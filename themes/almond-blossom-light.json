@@ -1,0 +1,67 @@
+{
+  "id": "almond-blossom-glass-light",
+  "label": "Almond Blossom Glass",
+  "mode": "light",
+  "seeds": {
+    // Core opaque palette — authentic Van Gogh pale sky-turquoise & deep teal-ink
+    "background": "#d9ecec",
+    "foreground": "#0d232a",
+    "primary": "#0b6e7d",
+    "primaryForeground": "#f7fdfd",
+    "codeForeground": "#08535f",
+
+    // Harmonized cerulean-celadon sidebar & warm almond-petal porcelain cards (soft borders)
+    "sidebar": "#c9e4e6",
+    "card": "#ebf6f5",
+    "homeGlow": "#7bcdd61a",
+    "border": "#8ec0c750",
+    "cardBorder": "#8ec0c740",
+    "sidebarStrong": "#bedde0",
+    "cardStrong": "#f2fafa",
+    "borderStrong": "#6aa6ae88",
+    "cardBorderStrong": "#6aa6ae80",
+
+    // Semantic accents (WCAG AA >= 4.7:1)
+    "link": "#09627a",
+    "success": "#176f51",
+    "warning": "#8f5209",
+    "error": "#ae3146"
+  },
+  "syntax": {
+    "comment": "#41656c",
+    "punctuation": "#325860",
+    "property": "#0d6274",
+    "deleted": "#ae3146",
+    "inserted": "#176f51",
+    "tag": "#ae3146",
+    "constant": "#8f5209",
+    "number": "#98500d",
+    "string": "#186b4c",
+    "attrName": "#106074",
+    "builtin": "#6f3e7f",
+    "operator": "#544132",
+    "variable": "#122f38",
+    "attrValue": "#186b4c",
+    "keyword": "#096472",
+    "function": "#145488",
+    "className": "#6f3e7f",
+    "regex": "#84481c"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-light.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-light.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

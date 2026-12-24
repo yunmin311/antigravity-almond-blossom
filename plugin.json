@@ -1,0 +1,18 @@
+{
+  "name": "almond-blossom-glass",
+  "displayName": "Almond Blossom Glass",
+  "version": "1.2.1",
+  "author": {
+    "name": "yunmin311",
+    "url": "https://github.com/yunmin311"
+  },
+  "homepage": "https://github.com/yunmin311/antigravity-almond-blossom",
+  "repository": "https://github.com/yunmin311/antigravity-almond-blossom",
+  "description": "Paired Light & Dark Antigravity themes inspired by Van Gogh's Almond Blossom (1890), pairing sharp oil brushwork and harmonized cerulean-porcelain UI surfaces with box-free carved floral reading-column ornaments and twinkling botanical glyphs.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "帮我微调 Almond Blossom 主题的侧边栏色调或花朵点缀密度",
+    "为 Almond Blossom 新增一套无动效静态省电变体",
+    "为 Almond Blossom 主题增加新变体并同步推送到 GitHub"
+  ]
+}
