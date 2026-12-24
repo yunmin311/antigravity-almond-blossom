@@ -24,14 +24,16 @@
 ### Dark Mode — Nocturne Teal（月夜深青）
 
 <p align="center">
-  <img src="./docs/preview-dark.gif" width="100%" alt="Almond Blossom Glass Dark Mode animated preview" />
+  <img src="./assets/chat-dark.webp" width="100%" alt="Almond Blossom Glass Dark Mode animated wallpaper" />
 </p>
 
 ### Light Mode — Daylight Cerulean（晴空青瓷）
 
 <p align="center">
-  <img src="./docs/preview-light.gif" width="100%" alt="Almond Blossom Glass Light Mode animated preview" />
+  <img src="./assets/chat-light.webp" width="100%" alt="Almond Blossom Glass Light Mode animated wallpaper" />
 </p>
+
+> *Real Antigravity desktop screen-recording GIFs coming soon.*
 
 ---
 
@@ -96,17 +98,14 @@ antigravity-almond-blossom/
 ├── themes/
 │   ├── almond-blossom-light.json   # Light preset (18 seeds + 18 syntax + 3 wallpapers)
 │   └── almond-blossom-dark.json    # Dark preset (18 seeds + 18 syntax + 3 wallpapers)
-├── assets/
-│   ├── logo.svg                    # Custom vector squircle plugin icon
-│   ├── home-light.webp             # Fast-load single-frame Home canvas (Light)
-│   ├── home-dark.webp              # Fast-load single-frame Home canvas (Dark)
-│   ├── chat-light.webp             # 20-frame seamless animated Chat canvas (Light)
-│   ├── chat-dark.webp              # 20-frame seamless animated Chat canvas (Dark)
-│   ├── chat-column-light.svg       # Box-free 60fps carved floral SVG margins (Light)
-│   └── chat-column-dark.svg        # Box-free 60fps carved floral SVG margins (Dark)
-└── docs/
-    ├── preview-dark.gif            # Animated Dark Mode showcase
-    └── preview-light.gif           # Animated Light Mode showcase
+└── assets/
+    ├── logo.svg                    # Custom vector squircle plugin icon
+    ├── home-light.webp             # Fast-load single-frame Home canvas (Light)
+    ├── home-dark.webp              # Fast-load single-frame Home canvas (Dark)
+    ├── chat-light.webp             # 20-frame seamless animated Chat canvas (Light)
+    ├── chat-dark.webp              # 20-frame seamless animated Chat canvas (Dark)
+    ├── chat-column-light.svg       # Box-free 60fps carved floral SVG margins (Light)
+    └── chat-column-dark.svg        # Box-free 60fps carved floral SVG margins (Dark)
 ```
 
 ### Platform Scope Note
