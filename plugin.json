@@ -1,14 +1,14 @@
 {
   "name": "almond-blossom-glass",
   "displayName": "Almond Blossom Glass",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "author": {
     "name": "yunmin311",
     "url": "https://github.com/yunmin311"
   },
   "homepage": "https://github.com/yunmin311/antigravity-almond-blossom",
   "repository": "https://github.com/yunmin311/antigravity-almond-blossom",
-  "description": "Botanical masterpiece theme collection for Antigravity — includes paired Light & Dark editions of Van Gogh's Almond Blossom (1890) and Monet's Water Lilies (1905), featuring crisp oil brushwork, twinkling floral accents, and box-free carved botanical reading margins.",
+  "description": "Botanical masterpiece theme collection for Antigravity — includes paired Light & Dark editions of Van Gogh's Almond Blossom (1890) and Monet's Water Lilies (1906), featuring crisp oil brushwork, twinkling floral accents, and box-free carved botanical reading margins.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "帮我微调 Almond Blossom 或 Water Lilies 主题的配色与花朵闪烁密度",

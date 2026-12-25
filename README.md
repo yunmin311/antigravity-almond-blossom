@@ -2,7 +2,7 @@
   <img src="./assets/logo.svg" width="64" height="64" alt="Almond Blossom Glass" />
   <h2 align="center">Almond Blossom Glass</h2>
   <p align="center">
-    Botanical masterpiece themes for Google Antigravity — Van Gogh's <em>Almond Blossom</em> (1890) &amp; Monet's <em>Water Lilies</em> (1905).<br />
+    Botanical masterpiece themes for Google Antigravity — Van Gogh's <em>Almond Blossom</em> (1890) &amp; Monet's <em>Water Lilies</em> (1906).<br />
     <sub>花卉名画系列主题包 · 亮暗双模式 · 动态花朵微粒与无边框阅读雕花</sub>
   </p>
 </div>
@@ -19,13 +19,13 @@
 
 ![Almond Blossom Light](./assets/chat-light.webp)
 
-### 02 · Water Lilies Glass — Monet (1905)
+### 02 · Water Lilies Glass — Monet (1906)
 
-**Dark — Pond Nocturne**
+**Dark — Sapphire Twilight**
 
 ![Water Lilies Dark](./assets/water-lilies-chat-dark.webp)
 
-**Light — Giverny Mist**
+**Light — Giverny Azure**
 
 ![Water Lilies Light](./assets/water-lilies-chat-light.webp)
 
@@ -55,13 +55,13 @@ Open **Plugins → Almond Blossom Glass**, click **Apply** under **Themes**, and
 
 | Role | Almond Blossom (Light / Dark) | Water Lilies (Light / Dark) |
 | :--- | :--- | :--- |
-| Background | `#d9ecec` / `#08141c` | `#e3e8f2` / `#0d111e` |
-| Sidebar | `#c9e4e6` / `#0c1d28` | `#d6deec` / `#12182a` |
-| Surface / Card | `#ebf6f5` / `#112634` | `#f0f3f9` / `#182036` |
-| Foreground | `#0d232a` / `#eef8f9` | `#171e30` / `#edf0fa` |
-| Primary | `#0b6e7d` / `#58d4dc` | `#524fa3` / `#9b96f2` |
-| Code | `#08535f` / `#88eee8` | `#44428c` / `#b5b1fa` |
-| Link | `#09627a` / `#74dceb` | `#3f539e` / `#98b8ff` |
+| Background | `#d9ecec` / `#08141c` | `#dceaf5` / `#0d1828` |
+| Sidebar | `#c9e4e6` / `#0c1d28` | `#cde0f0` / `#122136` |
+| Surface / Card | `#ebf6f5` / `#112634` | `#eef5fb` / `#182b44` |
+| Foreground | `#0d232a` / `#eef8f9` | `#102033` / `#ecf3fb` |
+| Primary | `#0b6e7d` / `#58d4dc` | `#265f9c` / `#6eb4f4` |
+| Code | `#08535f` / `#88eee8` | `#1d5185` / `#88ded6` |
+| Link | `#09627a` / `#74dceb` | `#1f5b9e` / `#7ec2ff` |
 
 Every edition includes 18 WCAG AA UI tokens, 18 Prism syntax tokens, a fast single-frame Home wallpaper, a 20-frame seamless animated Chat wallpaper, and a bespoke box-free 60fps carved floral SVG reading-column overlay (`chatColumn`).
 
@@ -96,5 +96,5 @@ Every edition includes 18 WCAG AA UI tokens, 18 Prism syntax tokens, a fast sing
 
 ## Credits
 
-- Base artworks: Vincent van Gogh, *Almond Blossom* (1890) & Claude Monet, *Nymphéas* (1905), Public Domain (Wikimedia Commons).
+- Base artworks: Vincent van Gogh, *Almond Blossom* (1890) & Claude Monet, *Water Lilies* (1906, Art Institute of Chicago), Public Domain (Wikimedia Commons).
 - License: [MIT](./LICENSE) © 2026 [yunmin311](https://github.com/yunmin311).

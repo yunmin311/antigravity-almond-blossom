@@ -2,13 +2,13 @@
   <defs>
     <!-- Delicate carved moonlit Water Lily (Dark Pond Nocturne edition) -->
     <g id="carvedLotus">
-      <path d="M0,2 C-7,-1 -13,-6 -14,-11 C-9,-10 -4,-6 0,0 Z" fill="#dcd8ff" fill-opacity="0.18" stroke="#b5b0f8" stroke-width="0.85"/>
-      <path d="M0,2 C7,-1 13,-6 14,-11 C9,-10 4,-6 0,0 Z" fill="#dcd8ff" fill-opacity="0.18" stroke="#b5b0f8" stroke-width="0.85"/>
-      <path d="M0,1 C-6,-4 -9,-11 -7,-16 C-3,-13 -1,-7 0,0 Z" fill="#f7c8dc" fill-opacity="0.24" stroke="#f2a2c0" stroke-width="0.85"/>
-      <path d="M0,1 C6,-4 9,-11 7,-16 C3,-13 1,-7 0,0 Z" fill="#f7c8dc" fill-opacity="0.24" stroke="#f2a2c0" stroke-width="0.85"/>
-      <path d="M0,1 C-3.6,-5 -3.6,-13 0,-18 C3.6,-13 3.6,-5 0,1 Z" fill="#f5f3ff" fill-opacity="0.30" stroke="#e4e2ff" stroke-width="0.9"/>
-      <circle cx="0" cy="-2" r="1.8" fill="#f2c87a"/>
-      <path d="M-12,5.5 Q0,8.2 12,5.5" fill="none" stroke="#9b96f2" stroke-width="0.75" stroke-opacity="0.46" stroke-linecap="round"/>
+      <path d="M0,2 C-7,-1 -13,-6 -14,-11 C-9,-10 -4,-6 0,0 Z" fill="#d8eeff" fill-opacity="0.20" stroke="#8cc8ff" stroke-width="0.85"/>
+      <path d="M0,2 C7,-1 13,-6 14,-11 C9,-10 4,-6 0,0 Z" fill="#d8eeff" fill-opacity="0.20" stroke="#8cc8ff" stroke-width="0.85"/>
+      <path d="M0,1 C-6,-4 -9,-11 -7,-16 C-3,-13 -1,-7 0,0 Z" fill="#fbc6d4" fill-opacity="0.26" stroke="#f49ab2" stroke-width="0.85"/>
+      <path d="M0,1 C6,-4 9,-11 7,-16 C3,-13 1,-7 0,0 Z" fill="#fbc6d4" fill-opacity="0.26" stroke="#f49ab2" stroke-width="0.85"/>
+      <path d="M0,1 C-3.6,-5 -3.6,-13 0,-18 C3.6,-13 3.6,-5 0,1 Z" fill="#eff7ff" fill-opacity="0.32" stroke="#dceeff" stroke-width="0.9"/>
+      <circle cx="0" cy="-2" r="1.8" fill="#f2ca7e"/>
+      <path d="M-12,5.5 Q0,8.2 12,5.5" fill="none" stroke="#6eb4f4" stroke-width="0.75" stroke-opacity="0.50" stroke-linecap="round"/>
     </g>
 
     <!-- Carved moonlit Lily Pad -->
@@ -33,9 +33,9 @@
     .md { font-size: 13px; }
     .sm { font-size: 11px; }
 
-    .ink-iris { fill: #b8b4fa; }
-    .ink-rose { fill: #f4a2c0; }
-    .ink-sage { fill: #7ae0bc; }
+    .ink-iris { fill: #84c4ff; }
+    .ink-rose { fill: #f49eb6; }
+    .ink-sage { fill: #74e0ba; }
     .ink-gold { fill: #f4cc82; }
 
     .r1 { animation: pondA 14s ease-in-out 0.0s infinite; }

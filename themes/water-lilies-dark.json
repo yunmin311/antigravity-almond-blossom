@@ -3,49 +3,49 @@
   "label": "Water Lilies Glass",
   "mode": "dark",
   "seeds": {
-    // Core opaque palette — Moonlit Giverny twilight indigo & luminous pearl lavender
-    "background": "#0d111e",
-    "foreground": "#edf0fa",
-    "primary": "#9b96f2",
-    "primaryForeground": "#0f1224",
-    "codeForeground": "#b5b1fa",
+    // Core opaque palette — Monet blue-hour sapphire twilight pond & moonlight pearl
+    "background": "#0d1828",
+    "foreground": "#ecf3fb",
+    "primary": "#6eb4f4",
+    "primaryForeground": "#0a1728",
+    "codeForeground": "#88ded6",
 
-    // Clean velvety twilight-indigo surfaces with whisper-subtle borders
-    "sidebar": "#12182a",
-    "card": "#182036",
-    "homeGlow": "#7d7ae01c",
-    "border": "#323f6688",
-    "cardBorder": "#41508088",
-    "sidebarStrong": "#0f1424",
-    "cardStrong": "#151c30",
-    "borderStrong": "#48588acc",
-    "cardBorderStrong": "#596ca6cc",
+    // Clean velvety sapphire-twilight surfaces with whisper-subtle borders
+    "sidebar": "#122136",
+    "card": "#182b44",
+    "homeGlow": "#5298e01e",
+    "border": "#2e4a6e88",
+    "cardBorder": "#3c5e8888",
+    "sidebarStrong": "#0f1c2e",
+    "cardStrong": "#15253c",
+    "borderStrong": "#466e9ecc",
+    "cardBorderStrong": "#5684bacc",
 
-    // Semantic accents (all WCAG AA >= 5.0:1 across background, card, and sidebar)
-    "link": "#98b8ff",
-    "success": "#72d8b4",
-    "warning": "#f0c67a",
-    "error": "#f094b4"
+    // Semantic accents — moonlit emerald pad, warm gold reflection, coral-rose lily (WCAG AA >= 6:1)
+    "link": "#7ec2ff",
+    "success": "#6adcb6",
+    "warning": "#f2ca7e",
+    "error": "#f292aa"
   },
   "syntax": {
-    "comment": "#848eb2",
-    "punctuation": "#9ba4c6",
-    "property": "#a8a4f8",
-    "deleted": "#f094b4",
-    "inserted": "#72d8b4",
-    "tag": "#f29abc",
-    "constant": "#f0c67a",
-    "number": "#f0c67a",
-    "string": "#7ce0be",
-    "attrName": "#a8a4f8",
-    "builtin": "#dfa8f8",
-    "operator": "#d4a6ba",
-    "variable": "#e6eaf8",
-    "attrValue": "#7ce0be",
-    "keyword": "#9b96f2",
-    "function": "#98b8ff",
-    "className": "#dfa8f8",
-    "regex": "#efb480"
+    "comment": "#7f9bb8",
+    "punctuation": "#95b0cc",
+    "property": "#88ded6",
+    "deleted": "#f292aa",
+    "inserted": "#6adcb6",
+    "tag": "#f49ab2",
+    "constant": "#f2ca7e",
+    "number": "#f2ca7e",
+    "string": "#7ce2be",
+    "attrName": "#88ded6",
+    "builtin": "#d4b4fc",
+    "operator": "#d8b0be",
+    "variable": "#e4eef9",
+    "attrValue": "#7ce2be",
+    "keyword": "#7ec2ff",
+    "function": "#92ccff",
+    "className": "#d4b4fc",
+    "regex": "#f0b882"
   },
   "wallpapers": {
     "home": {

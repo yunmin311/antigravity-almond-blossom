@@ -3,17 +3,17 @@
     <!-- Delicate carved multi-petal Water Lily (Light Giverny Mist edition) -->
     <g id="carvedLotus">
       <!-- Outer lotus petals -->
-      <path d="M0,2 C-7,-1 -13,-6 -14,-11 C-9,-10 -4,-6 0,0 Z" fill="#ffffff" fill-opacity="0.72" stroke="#54529e" stroke-width="0.85"/>
-      <path d="M0,2 C7,-1 13,-6 14,-11 C9,-10 4,-6 0,0 Z" fill="#ffffff" fill-opacity="0.72" stroke="#54529e" stroke-width="0.85"/>
+      <path d="M0,2 C-7,-1 -13,-6 -14,-11 C-9,-10 -4,-6 0,0 Z" fill="#ffffff" fill-opacity="0.78" stroke="#265f9c" stroke-width="0.85"/>
+      <path d="M0,2 C7,-1 13,-6 14,-11 C9,-10 4,-6 0,0 Z" fill="#ffffff" fill-opacity="0.78" stroke="#265f9c" stroke-width="0.85"/>
       <!-- Mid lotus petals -->
-      <path d="M0,1 C-6,-4 -9,-11 -7,-16 C-3,-13 -1,-7 0,0 Z" fill="#fae6ee" fill-opacity="0.82" stroke="#6c5296" stroke-width="0.85"/>
-      <path d="M0,1 C6,-4 9,-11 7,-16 C3,-13 1,-7 0,0 Z" fill="#fae6ee" fill-opacity="0.82" stroke="#6c5296" stroke-width="0.85"/>
+      <path d="M0,1 C-6,-4 -9,-11 -7,-16 C-3,-13 -1,-7 0,0 Z" fill="#fde3ea" fill-opacity="0.88" stroke="#b53a5a" stroke-width="0.85"/>
+      <path d="M0,1 C6,-4 9,-11 7,-16 C3,-13 1,-7 0,0 Z" fill="#fde3ea" fill-opacity="0.88" stroke="#b53a5a" stroke-width="0.85"/>
       <!-- Center upright lotus petal -->
-      <path d="M0,1 C-3.6,-5 -3.6,-13 0,-18 C3.6,-13 3.6,-5 0,1 Z" fill="#ffffff" fill-opacity="0.88" stroke="#54529e" stroke-width="0.9"/>
+      <path d="M0,1 C-3.6,-5 -3.6,-13 0,-18 C3.6,-13 3.6,-5 0,1 Z" fill="#ffffff" fill-opacity="0.90" stroke="#265f9c" stroke-width="0.9"/>
       <!-- Soft golden stamen base -->
       <circle cx="0" cy="-2" r="1.8" fill="#c48224"/>
       <!-- Gentle horizontal water-ripple arc underneath -->
-      <path d="M-12,5.5 Q0,8.2 12,5.5" fill="none" stroke="#4a63a8" stroke-width="0.75" stroke-opacity="0.48" stroke-linecap="round"/>
+      <path d="M-12,5.5 Q0,8.2 12,5.5" fill="none" stroke="#265f9c" stroke-width="0.75" stroke-opacity="0.50" stroke-linecap="round"/>
     </g>
 
     <!-- Carved notched round Lily Pad with subtle radiating veins -->
@@ -38,9 +38,9 @@
     .md { font-size: 13px; }
     .sm { font-size: 11px; }
 
-    .ink-iris { fill: #494894; }
-    .ink-rose { fill: #9c4064; }
-    .ink-sage { fill: #246d58; }
+    .ink-iris { fill: #205c9a; }
+    .ink-rose { fill: #b03a58; }
+    .ink-sage { fill: #1b6f58; }
     .ink-gold { fill: #945b14; }
     .ink-etch { fill: #ffffff; opacity: 0.78; }
 
