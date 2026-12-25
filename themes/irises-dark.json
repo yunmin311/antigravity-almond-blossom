@@ -1,0 +1,67 @@
+{
+  "id": "irises-dark",
+  "label": "Irises",
+  "mode": "dark",
+  "seeds": {
+    // Core opaque palette — Moonlit Prussian-indigo garden & white-iris pearl ink
+    "background": "#0d1324",
+    "foreground": "#ebf0fc",
+    "primary": "#7d99ff",
+    "primaryForeground": "#0a1020",
+    "codeForeground": "#9bb6ff",
+
+    // 91% translucent moonlit indigo sidebar & twilight-glass cards + whisper-soft hairlines
+    "sidebar": "#10182ce8",
+    "card": "#151f38e8",
+    "homeGlow": "#6c8aff28",
+    "border": "#88a4ff22",
+    "cardBorder": "#88a4ff2e",
+    "sidebarStrong": "#141f38",
+    "cardStrong": "#192644f7",
+    "borderStrong": "#7d99ff7a",
+    "cardBorderStrong": "#7d99ff72",
+
+    // Semantic accents (WCAG AA >= 4.7:1)
+    "link": "#8eaaff",
+    "success": "#5ad4ae",
+    "warning": "#f4c86c",
+    "error": "#f2889c"
+  },
+  "syntax": {
+    "comment": "#8897b8",
+    "punctuation": "#9ba9c8",
+    "property": "#8eb0ff",
+    "deleted": "#f2889c",
+    "inserted": "#5ad4ae",
+    "tag": "#e596b8",
+    "constant": "#f4c86c",
+    "number": "#f0be64",
+    "string": "#6adab6",
+    "attrName": "#9cb8ff",
+    "builtin": "#b9a4ff",
+    "operator": "#b2bedc",
+    "variable": "#e8eefc",
+    "attrValue": "#6adab6",
+    "keyword": "#82a0ff",
+    "function": "#94b4ff",
+    "className": "#c2aeff",
+    "regex": "#f2b878"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/irises-home-dark.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/irises-chat-dark.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/irises-column-dark.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

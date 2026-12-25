@@ -1,0 +1,67 @@
+{
+  "id": "irises-light",
+  "label": "Irises",
+  "mode": "light",
+  "seeds": {
+    // Core opaque palette — Saint-Rémy morning alabaster & Van Gogh cobalt-ultramarine
+    "background": "#f1f4fa",
+    "foreground": "#161e36",
+    "primary": "#324bb8",
+    "primaryForeground": "#f9fbff",
+    "codeForeground": "#264296",
+
+    // 91% translucent cool-alabaster sidebar & ivory-glass cards + whisper-soft hairlines
+    "sidebar": "#e8edf8e8",
+    "card": "#f8faffe8",
+    "homeGlow": "#5e7ae81e",
+    "border": "#5870b826",
+    "cardBorder": "#5870b836",
+    "sidebarStrong": "#dce4f4",
+    "cardStrong": "#fbfdfff7",
+    "borderStrong": "#4860a884",
+    "cardBorderStrong": "#4860a87c",
+
+    // Semantic accents (WCAG AA >= 4.7:1)
+    "link": "#2b45b0",
+    "success": "#166d56",
+    "warning": "#94570a",
+    "error": "#b2344c"
+  },
+  "syntax": {
+    "comment": "#536280",
+    "punctuation": "#41506e",
+    "property": "#2c4aa6",
+    "deleted": "#b2344c",
+    "inserted": "#166d56",
+    "tag": "#9e3c62",
+    "constant": "#94570a",
+    "number": "#9c5510",
+    "string": "#176b54",
+    "attrName": "#304cb2",
+    "builtin": "#613da8",
+    "operator": "#4c546e",
+    "variable": "#18233f",
+    "attrValue": "#176b54",
+    "keyword": "#324bb8",
+    "function": "#2544a4",
+    "className": "#613da8",
+    "regex": "#8a4a18"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/irises-home-light.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/irises-chat-light.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/irises-column-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

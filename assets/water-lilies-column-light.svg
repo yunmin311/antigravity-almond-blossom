@@ -1,178 +1,102 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 980" preserveAspectRatio="xMidYMid slice">
-  <defs>
-    <!-- Carved Water Lily (Light Giverny Azure edition) -->
-    <g id="carvedLotus">
-      <path d="M0,2 C-7,-1 -13,-6 -14,-11 C-9,-10 -4,-6 0,0 Z" fill="#ffffff" fill-opacity="0.80" stroke="#265f9c" stroke-width="0.85"/>
-      <path d="M0,2 C7,-1 13,-6 14,-11 C9,-10 4,-6 0,0 Z" fill="#ffffff" fill-opacity="0.80" stroke="#265f9c" stroke-width="0.85"/>
-      <path d="M0,1 C-6,-4 -9,-11 -7,-16 C-3,-13 -1,-7 0,0 Z" fill="#fde3ea" fill-opacity="0.90" stroke="#b53a5a" stroke-width="0.85"/>
-      <path d="M0,1 C6,-4 9,-11 7,-16 C3,-13 1,-7 0,0 Z" fill="#fde3ea" fill-opacity="0.90" stroke="#b53a5a" stroke-width="0.85"/>
-      <path d="M0,1 C-3.6,-5 -3.6,-13 0,-18 C3.6,-13 3.6,-5 0,1 Z" fill="#ffffff" fill-opacity="0.92" stroke="#265f9c" stroke-width="0.9"/>
-      <circle cx="0" cy="-2" r="1.8" fill="#c48224"/>
-      <path d="M-12,5.5 Q0,8.2 12,5.5" fill="none" stroke="#265f9c" stroke-width="0.75" stroke-opacity="0.52" stroke-linecap="round"/>
-    </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="none">
+  <!-- Flora Atelier Edition 02 (Water Lilies): Zero-collision right-anchored Giverny pond physics -->
+  <svg x="942" y="0" width="58" height="1000" viewBox="0 0 58 1000" preserveAspectRatio="xMaxYMid meet">
+    <defs>
+      <g id="carvedLotus">
+        <path d="M0,2 C-7,-1 -13,-6 -14,-11 C-9,-10 -4,-6 0,0 Z" fill="#ffffff" fill-opacity="0.80" stroke="#265f9c" stroke-width="0.85"/>
+        <path d="M0,2 C7,-1 13,-6 14,-11 C9,-10 4,-6 0,0 Z" fill="#ffffff" fill-opacity="0.80" stroke="#265f9c" stroke-width="0.85"/>
+        <path d="M0,1 C-6,-4 -9,-11 -7,-16 C-3,-13 -1,-7 0,0 Z" fill="#fde3ea" fill-opacity="0.90" stroke="#b53a5a" stroke-width="0.85"/>
+        <path d="M0,1 C6,-4 9,-11 7,-16 C3,-13 1,-7 0,0 Z" fill="#fde3ea" fill-opacity="0.90" stroke="#b53a5a" stroke-width="0.85"/>
+        <path d="M0,1 C-3.6,-5 -3.6,-13 0,-18 C3.6,-13 3.6,-5 0,1 Z" fill="#ffffff" fill-opacity="0.92" stroke="#265f9c" stroke-width="0.9"/>
+        <circle cx="0" cy="-2" r="1.8" fill="#c48224"/>
+        <path d="M-12,5.5 Q0,8.2 12,5.5" fill="none" stroke="#265f9c" stroke-width="0.75" stroke-opacity="0.52" stroke-linecap="round"/>
+      </g>
+      <g id="carvedPad">
+        <path d="M0,0 L10,-3.5 A11,7.2 0 1,1 7.5,-6.2 Z" fill="#d8ece4" fill-opacity="0.68" stroke="#1b6f58" stroke-width="0.85"/>
+        <path d="M0,0 L-8,1.5 M0,0 L-5,-4.5 M0,0 L-3,5.2" fill="none" stroke="#1b6f58" stroke-width="0.6" stroke-opacity="0.50" stroke-linecap="round"/>
+      </g>
+      <g id="rippleRing">
+        <ellipse cx="0" cy="0" rx="14" ry="5.2" fill="none" stroke="#265f9c" stroke-width="0.85"/>
+        <ellipse cx="0" cy="0" rx="7.5" ry="2.8" fill="none" stroke="#b53a5a" stroke-width="0.7" stroke-opacity="0.72"/>
+      </g>
+    </defs>
 
-    <!-- Carved Notched Floating Lily Pad -->
-    <g id="carvedPad">
-      <path d="M0,0 L10,-3.5 A11,7.2 0 1,1 7.5,-6.2 Z" fill="#d8ece4" fill-opacity="0.68" stroke="#1b6f58" stroke-width="0.85"/>
-      <path d="M0,0 L-8,1.5 M0,0 L-5,-4.5 M0,0 L-3,5.2" fill="none" stroke="#1b6f58" stroke-width="0.6" stroke-opacity="0.50" stroke-linecap="round"/>
-    </g>
+    <style>
+      .g { font-family: 'DejaVu Sans Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; user-select: none; }
+      .md { font-size: 13px; } .sm { font-size: 11px; }
+      .ink-azure { fill: #1f5a96; } .ink-rose { fill: #b03a58; }
+      .ink-sage  { fill: #1b6f58; } .ink-gold { fill: #945b14; }
 
-    <!-- Expanding Water-Surface Ripple Ring (centered at 0,0 for crisp scale expansion) -->
-    <g id="rippleRing">
-      <ellipse cx="0" cy="0" rx="14" ry="5.2" fill="none" stroke="#265f9c" stroke-width="0.85"/>
-      <ellipse cx="0" cy="0" rx="7.5" ry="2.8" fill="none" stroke="#b53a5a" stroke-width="0.7" stroke-opacity="0.72"/>
-    </g>
-  </defs>
+      .buoy-a { transform-box: fill-box; transform-origin: center; animation: lotusBuoyA 9.5s ease-in-out 0.0s infinite; }
+      .buoy-b { transform-box: fill-box; transform-origin: center; animation: lotusBuoyB 11.5s ease-in-out 2.6s infinite; }
+      .rip-1  { transform-box: fill-box; transform-origin: center; animation: rippleExpand 7.4s ease-out 0.0s infinite; }
+      .rip-2  { transform-box: fill-box; transform-origin: center; animation: rippleExpand 7.4s ease-out 2.5s infinite; }
+      .rip-3  { transform-box: fill-box; transform-origin: center; animation: rippleExpand 7.4s ease-out 5.0s infinite; }
+      .glint-1 { animation: waterGlint 6.4s ease-in-out 0.4s infinite; }
+      .glint-2 { animation: waterGlint 7.6s ease-in-out 3.1s infinite; }
+      .wavelet { animation: waveletSlide 8.5s ease-in-out infinite; }
 
-  <style>
-    .g {
-      font-family: 'DejaVu Sans Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
-      user-select: none;
-    }
-    .lg { font-size: 15px; }
-    .md { font-size: 13px; }
-    .sm { font-size: 11px; }
-
-    .ink-azure { fill: #1f5a96; }
-    .ink-rose  { fill: #b03a58; }
-    .ink-sage  { fill: #1b6f58; }
-    .ink-gold  { fill: #945b14; }
-    .ink-etch  { fill: #ffffff; opacity: 0.78; }
-
-    /* Motion 1 (Left bank): Buoyant floating rocking on gentle pond swells */
-    .buoy-a { transform-box: fill-box; transform-origin: center; animation: lotusBuoyA 9.5s ease-in-out 0.0s infinite; }
-    .buoy-b { transform-box: fill-box; transform-origin: center; animation: lotusBuoyB 11.5s ease-in-out 2.4s infinite; }
-    .buoy-c { transform-box: fill-box; transform-origin: center; animation: lotusBuoyA 10.5s ease-in-out 5.1s infinite; }
-
-    /* Motion 2 (Right bank): Expanding concentric raindrop/pond ripples */
-    .rip-1 { transform-box: fill-box; transform-origin: center; animation: rippleExpand 7.2s ease-out 0.0s infinite; }
-    .rip-2 { transform-box: fill-box; transform-origin: center; animation: rippleExpand 7.2s ease-out 2.4s infinite; }
-    .rip-3 { transform-box: fill-box; transform-origin: center; animation: rippleExpand 7.2s ease-out 4.8s infinite; }
-
-    /* Motion 3 (Right bank and reflections): Quick sunlit water-surface glint with calm rest */
-    .glint-1 { animation: waterGlint 6.4s ease-in-out 0.4s infinite; }
-    .glint-2 { animation: waterGlint 7.8s ease-in-out 2.6s infinite; }
-    .glint-3 { animation: waterGlint 6.8s ease-in-out 4.2s infinite; }
-
-    /* Motion 4: Subtle horizontal water-current wavelet slide */
-    .wavelet-a { animation: waveletSlide 8.5s ease-in-out 0.0s infinite; }
-    .wavelet-b { animation: waveletSlide 8.5s ease-in-out 4.2s infinite; }
-
-    @keyframes lotusBuoyA {
-      0%, 100% { transform: translate(0px, 0px) rotate(-4.5deg); opacity: 0.72; }
-      50%      { transform: translate(2px, -4px) rotate(4.5deg); opacity: 0.96; }
-    }
-    @keyframes lotusBuoyB {
-      0%, 100% { transform: translate(0px, 0px) rotate(5deg); opacity: 0.66; }
-      50%      { transform: translate(-2px, 3.5px) rotate(-4deg); opacity: 0.92; }
-    }
-    @keyframes rippleExpand {
-      0%   { transform: scale(0.55); opacity: 0.0; }
-      18%  { transform: scale(0.82); opacity: 0.80; }
-      85%  { transform: scale(1.42); opacity: 0.14; }
-      100% { transform: scale(1.52); opacity: 0.0; }
-    }
-    @keyframes waterGlint {
-      0%, 62%, 100% { opacity: 0.24; }
-      78%           { opacity: 0.96; }
-    }
-    @keyframes waveletSlide {
-      0%, 100% { transform: translateX(-3px); opacity: 0.36; }
-      50%      { transform: translateX(3.5px); opacity: 0.82; }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      .buoy-a, .buoy-b, .buoy-c, .rip-1, .rip-2, .rip-3, .glint-1, .glint-2, .glint-3, .wavelet-a, .wavelet-b {
-        animation: none;
-        opacity: 0.62;
+      @keyframes lotusBuoyA {
+        0%, 100% { transform: translate(0px, 0px) rotate(-4.5deg); opacity: 0.72; }
+        50%      { transform: translate(-2px, -4px) rotate(4.5deg); opacity: 0.96; }
       }
-    }
-  </style>
+      @keyframes lotusBuoyB {
+        0%, 100% { transform: translate(0px, 0px) rotate(5deg); opacity: 0.66; }
+        50%      { transform: translate(2px, 3.5px) rotate(-4deg); opacity: 0.92; }
+      }
+      @keyframes rippleExpand {
+        0%   { transform: scale(0.55); opacity: 0.0; }
+        18%  { transform: scale(0.82); opacity: 0.80; }
+        85%  { transform: scale(1.40); opacity: 0.14; }
+        100% { transform: scale(1.50); opacity: 0.0; }
+      }
+      @keyframes waterGlint {
+        0%, 62%, 100% { opacity: 0.24; }
+        78%           { opacity: 0.96; }
+      }
+      @keyframes waveletSlide {
+        0%, 100% { transform: translateX(-3px); opacity: 0.36; }
+        50%      { transform: translateX(3px);  opacity: 0.82; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .buoy-a, .buoy-b, .rip-1, .rip-2, .rip-3, .glint-1, .glint-2, .wavelet { animation: none; opacity: 0.62; }
+      }
+    </style>
 
-  <!-- ASYMMETRIC LEFT MARGIN: Floating Carved Water Lilies and Buoyant Lily Pads (gentle rocking motion) -->
-  <g transform="translate(24, 96)">
-    <g class="buoy-a"><use href="#carvedLotus" transform="scale(0.98)"/></g>
-  </g>
-  <g class="wavelet-a">
-    <text x="11" y="132" class="g sm ink-azure">∼≈</text>
-  </g>
+    <!-- Pond choreography strictly inside right 3rem margin (zero left-sidebar collision) -->
+    <g transform="translate(31, 108)">
+      <g class="buoy-a"><use href="#carvedLotus" transform="scale(0.98)"/></g>
+    </g>
+    <g class="wavelet"><text x="20" y="142" class="g sm ink-azure">∼≈</text></g>
 
-  <g transform="translate(23, 242)">
-    <g class="buoy-b"><use href="#carvedPad" transform="rotate(-12) scale(0.95)"/></g>
-  </g>
-  <g class="glint-2">
-    <text x="14" y="276" class="g sm ink-rose">❁</text>
-  </g>
+    <g transform="translate(32, 232)">
+      <g class="rip-1"><use href="#rippleRing"/></g>
+    </g>
+    <g class="glint-1"><text x="29" y="236" class="g sm ink-gold">✦</text></g>
 
-  <g transform="translate(24, 412)">
-    <g class="buoy-c"><use href="#carvedLotus" transform="scale(0.90)"/></g>
-  </g>
-  <g class="wavelet-b">
-    <text x="13" y="448" class="g sm ink-sage">≈</text>
-    <text x="27" y="466" class="g sm ink-gold">∘</text>
-  </g>
+    <g transform="translate(30, 356)">
+      <g class="buoy-b"><use href="#carvedPad" transform="rotate(-14) scale(0.95)"/></g>
+    </g>
+    <g class="glint-2"><text x="22" y="392" class="g sm ink-rose">❁</text></g>
 
-  <g transform="translate(23, 608)">
-    <g class="buoy-a"><use href="#carvedPad" transform="rotate(20) scale(0.92)"/></g>
-  </g>
-  <g class="glint-1">
-    <text x="24" y="646" class="g sm ink-azure">✧</text>
-  </g>
+    <g transform="translate(31, 502)">
+      <g class="buoy-a"><use href="#carvedLotus" transform="scale(0.92)"/></g>
+    </g>
+    <g transform="translate(32, 622)">
+      <g class="rip-2"><use href="#rippleRing" transform="scale(0.94)"/></g>
+    </g>
+    <g class="glint-2"><text x="29" y="626" class="g sm ink-rose">◎</text></g>
 
-  <g transform="translate(24, 782)">
-    <g class="buoy-b"><use href="#carvedLotus" transform="scale(0.94)"/></g>
-  </g>
-  <g class="wavelet-a">
-    <text x="11" y="822" class="g sm ink-azure">∼≈</text>
-  </g>
+    <g transform="translate(30, 742)">
+      <g class="buoy-b"><use href="#carvedPad" transform="rotate(18) scale(0.92)"/></g>
+    </g>
+    <g class="wavelet"><text x="21" y="782" class="g sm ink-sage">≈∼</text></g>
 
-  <g transform="translate(22, 916)">
-    <g class="buoy-c"><use href="#carvedPad" transform="rotate(-24) scale(0.84)"/></g>
-  </g>
-
-  <!-- ASYMMETRIC RIGHT MARGIN: Expanding Pond Ripples, Wavelet ASCII and Sunlit Shimmer Glints -->
-  <g transform="translate(894, 118)">
-    <g class="rip-1"><use href="#rippleRing"/></g>
-  </g>
-  <g class="glint-1">
-    <text x="891" y="122" class="g sm ink-gold">✦</text>
-    <text x="884" y="156" class="g sm ink-azure">≈</text>
-  </g>
-
-  <g class="wavelet-b">
-    <text x="886" y="252" class="g md ink-etch">❃</text>
-    <text x="885" y="251" class="g md ink-rose">❃</text>
-    <text x="896" y="274" class="g sm ink-azure">∼</text>
-  </g>
-
-  <g transform="translate(895, 368)">
-    <g class="rip-2"><use href="#rippleRing" transform="scale(0.92)"/></g>
-  </g>
-  <g class="glint-2">
-    <text x="891" y="372" class="g sm ink-rose">◎</text>
-    <text x="882" y="408" class="g sm ink-sage">∘</text>
-  </g>
-
-  <g class="wavelet-a">
-    <text x="884" y="516" class="g sm ink-azure">≈∼</text>
-    <text x="893" y="544" class="g md ink-gold">❁</text>
-  </g>
-
-  <g transform="translate(894, 660)">
-    <g class="rip-3"><use href="#rippleRing" transform="scale(0.98)"/></g>
-  </g>
-  <g class="glint-3">
-    <text x="891" y="664" class="g sm ink-gold">✧</text>
-    <text x="885" y="702" class="g sm ink-rose">◌</text>
-  </g>
-
-  <g class="wavelet-b">
-    <text x="886" y="808" class="g md ink-etch">❃</text>
-    <text x="885" y="807" class="g md ink-azure">❃</text>
-    <text x="896" y="834" class="g sm ink-sage">≈</text>
-  </g>
-
-  <g transform="translate(895, 916)">
-    <g class="rip-1"><use href="#rippleRing" transform="scale(0.84)"/></g>
-  </g>
+    <g transform="translate(31, 876)">
+      <g class="buoy-a"><use href="#carvedLotus" transform="scale(0.94)"/></g>
+    </g>
+    <g transform="translate(32, 946)">
+      <g class="rip-3"><use href="#rippleRing" transform="scale(0.84)"/></g>
+    </g>
+  </svg>
 </svg>
