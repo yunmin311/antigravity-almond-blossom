@@ -1,6 +1,6 @@
 {
-  "id": "almond-blossom-glass-light",
-  "label": "Almond Blossom Glass",
+  "id": "almond-blossom-light",
+  "label": "Almond Blossom",
   "mode": "light",
   "seeds": {
     // Core opaque palette — authentic Van Gogh pale sky-turquoise & deep teal-ink
@@ -10,14 +10,14 @@
     "primaryForeground": "#f7fdfd",
     "codeForeground": "#08535f",
 
-    // Harmonized cerulean-celadon sidebar & warm almond-petal porcelain cards (soft borders)
+    // Crisp celadon sidebar + subtle 91% translucent porcelain cards (no text bleed-through)
     "sidebar": "#c9e4e6",
-    "card": "#ebf6f5",
+    "card": "#ebf6f5e8",
     "homeGlow": "#7bcdd61a",
     "border": "#8ec0c750",
     "cardBorder": "#8ec0c740",
     "sidebarStrong": "#bedde0",
-    "cardStrong": "#f2fafa",
+    "cardStrong": "#f2fafaf7",
     "borderStrong": "#6aa6ae88",
     "cardBorderStrong": "#6aa6ae80",
 

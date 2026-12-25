@@ -1,18 +1,18 @@
 {
-  "name": "almond-blossom-glass",
-  "displayName": "Almond Blossom Glass",
-  "version": "1.3.2",
+  "name": "flora-atelier",
+  "displayName": "Flora Atelier",
+  "version": "1.4.0",
   "author": {
     "name": "yunmin311",
     "url": "https://github.com/yunmin311"
   },
-  "homepage": "https://github.com/yunmin311/antigravity-almond-blossom",
-  "repository": "https://github.com/yunmin311/antigravity-almond-blossom",
-  "description": "Botanical masterpiece theme collection for Antigravity — includes paired Light & Dark editions of Van Gogh's Almond Blossom (1890) and Monet's Water Lilies (1906), featuring crisp oil brushwork, twinkling floral accents, and box-free carved botanical reading margins.",
+  "homepage": "https://github.com/yunmin311/antigravity-flora-atelier",
+  "repository": "https://github.com/yunmin311/antigravity-flora-atelier",
+  "description": "Botanical masterpiece theme studio for Antigravity — paired Light & Dark editions of Van Gogh's Almond Blossom (1890) and Monet's Water Lilies (1906), featuring crisp oil brushwork, bespoke botanical animations, and box-free carved SVG reading margins.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
-    "帮我微调 Almond Blossom 或 Water Lilies 主题的配色与花朵闪烁密度",
-    "按照同一套花卉设计语言，新增第三套名画花卉主题（如梵高鸢尾花或向日葵）",
+    "帮我微调 Flora Atelier 中 Almond Blossom 或 Water Lilies 的面板透明度与配色",
+    "按照 Flora Atelier 统一花卉设计语言，新增第三套名画花卉主题（如梵高鸢尾花或向日葵）",
     "把我的真机录屏转换成高清 GIF 替换到 GitHub README 预览区"
   ]
 }

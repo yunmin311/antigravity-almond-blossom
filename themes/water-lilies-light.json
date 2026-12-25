@@ -1,6 +1,6 @@
 {
-  "id": "water-lilies-glass-light",
-  "label": "Water Lilies Glass",
+  "id": "water-lilies-light",
+  "label": "Water Lilies",
   "mode": "light",
   "seeds": {
     // Core opaque palette — Giverny sunlit cobalt-azure pond & deep sapphire ink
@@ -10,18 +10,18 @@
     "primaryForeground": "#f7fbff",
     "codeForeground": "#1d5185",
 
-    // Harmonized sunlit Giverny azure sidebar & pearl-azure cards (whisper-soft borders)
+    // Crisp Giverny azure sidebar + subtle 91% translucent pearl-azure cards
     "sidebar": "#cde0f0",
-    "card": "#eef5fb",
+    "card": "#eef5fbe8",
     "homeGlow": "#69ace61c",
     "border": "#88b0d452",
     "cardBorder": "#88b0d444",
     "sidebarStrong": "#bfd6ea",
-    "cardStrong": "#f4f9fd",
+    "cardStrong": "#f4f9fdf7",
     "borderStrong": "#5f8eb888",
     "cardBorderStrong": "#5f8eb880",
 
-    // Semantic accents — emerald lily pad, sunlit gold, coral-rose lotus (WCAG AA >= 4.7:1)
+    // Semantic accents (WCAG AA >= 4.7:1)
     "link": "#1f5b9e",
     "success": "#1c6f58",
     "warning": "#915510",

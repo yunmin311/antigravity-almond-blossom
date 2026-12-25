@@ -1,15 +1,15 @@
 <div align="center">
-  <img src="./assets/logo.svg" width="64" height="64" alt="Almond Blossom Glass" />
-  <h2 align="center">Almond Blossom Glass</h2>
+  <img src="./assets/logo.svg" width="64" height="64" alt="Flora Atelier" />
+  <h2 align="center">Flora Atelier</h2>
   <p align="center">
     Botanical masterpiece themes for Google Antigravity — Van Gogh's <em>Almond Blossom</em> (1890) &amp; Monet's <em>Water Lilies</em> (1906).<br />
-    <sub>花卉名画系列主题包 · 亮暗双模式 · 动态花朵微粒与无边框阅读雕花</sub>
+    <sub>花卉名画主题画室 · 亮暗双模式 · 动态花朵微粒与非对称无边框阅读雕花</sub>
   </p>
 </div>
 
 ## Editions
 
-### 01 · Almond Blossom Glass — Van Gogh (1890)
+### 01 · Almond Blossom — Van Gogh (1890)
 
 **Dark — Nocturne Teal**
 
@@ -19,7 +19,7 @@
 
 ![Almond Blossom Light](./assets/chat-light.webp)
 
-### 02 · Water Lilies Glass — Monet (1906)
+### 02 · Water Lilies — Monet (1906)
 
 **Dark — Sapphire Twilight**
 
@@ -38,16 +38,16 @@
 **macOS / Linux**
 
 ```bash
-git clone https://github.com/yunmin311/antigravity-almond-blossom.git ~/.gemini/config/plugins/almond-blossom-glass
+git clone https://github.com/yunmin311/antigravity-flora-atelier.git ~/.gemini/config/plugins/flora-atelier
 ```
 
 **Windows (PowerShell)**
 
 ```powershell
-git clone https://github.com/yunmin311/antigravity-almond-blossom.git "$env:USERPROFILE\.gemini\config\plugins\almond-blossom-glass"
+git clone https://github.com/yunmin311/antigravity-flora-atelier.git "$env:USERPROFILE\.gemini\config\plugins\flora-atelier"
 ```
 
-Open **Plugins → Almond Blossom Glass**, click **Apply** under **Themes**, and switch between **Almond Blossom Glass** and **Water Lilies Glass** (Light / Dark) anytime in **Settings → Appearance → Preset**.
+Open **Plugins → Flora Atelier**, click **Apply** under **Themes**, and switch between **Almond Blossom** and **Water Lilies** (Light / Dark) anytime in **Settings → Appearance → Preset**.
 
 ---
 
@@ -57,13 +57,13 @@ Open **Plugins → Almond Blossom Glass**, click **Apply** under **Themes**, and
 | :--- | :--- | :--- |
 | Background | `#d9ecec` / `#08141c` | `#dceaf5` / `#0d1828` |
 | Sidebar | `#c9e4e6` / `#0c1d28` | `#cde0f0` / `#122136` |
-| Surface / Card | `#ebf6f5` / `#112634` | `#eef5fb` / `#182b44` |
+| Surface / Card | `#ebf6f5e8` / `#112634e8` | `#eef5fbe8` / `#182b44e8` |
 | Foreground | `#0d232a` / `#eef8f9` | `#102033` / `#ecf3fb` |
 | Primary | `#0b6e7d` / `#58d4dc` | `#265f9c` / `#6eb4f4` |
 | Code | `#08535f` / `#88eee8` | `#1d5185` / `#88ded6` |
 | Link | `#09627a` / `#74dceb` | `#1f5b9e` / `#7ec2ff` |
 
-Every edition includes 18 WCAG AA UI tokens, 18 Prism syntax tokens, a fast single-frame Home wallpaper, a 20-frame seamless animated Chat wallpaper, and a bespoke box-free 60fps carved floral SVG reading-column overlay (`chatColumn`).
+Every edition includes 18 WCAG AA UI tokens, 18 Prism syntax tokens, a fast single-frame Home canvas, a 20-frame seamless animated Chat canvas with adaptive center readability, and bespoke box-free 60fps carved SVG reading-column ornaments (`chatColumn`).
 
 ---
 
@@ -85,8 +85,8 @@ Every edition includes 18 WCAG AA UI tokens, 18 Prism syntax tokens, a fast sing
 
 ## Roadmap
 
-- [x] Edition 01 — Van Gogh *Almond Blossom* (Light & Dark)
-- [x] Edition 02 — Monet *Water Lilies* (Light & Dark, bespoke lotus & ripple ornaments)
+- [x] Edition 01 — **Almond Blossom** (Van Gogh 1890, Light & Dark, breeze-drifting blossom margins)
+- [x] Edition 02 — **Water Lilies** (Monet 1906, Light & Dark, asymmetric floating lotus & expanding pond-ripple margins)
 - [ ] Real desktop screen-recording GIF previews
 - [ ] Additional botanical editions (e.g. Van Gogh *Irises*, *Sunflowers*)
 - [ ] Multi-harness theme adapters for other agent interfaces

@@ -1,6 +1,6 @@
 {
-  "id": "almond-blossom-glass-dark",
-  "label": "Almond Blossom Glass",
+  "id": "almond-blossom-dark",
+  "label": "Almond Blossom",
   "mode": "dark",
   "seeds": {
     // Core opaque palette — calm midnight Prussian sea-slate & moonlit ivory
@@ -10,14 +10,14 @@
     "primaryForeground": "#06181f",
     "codeForeground": "#88eee8",
 
-    // Clean velvety night-teal surfaces with whisper-subtle borders
+    // Crisp night-teal sidebar + subtle 91% translucent cards (gentle depth, zero overlap)
     "sidebar": "#0c1d28",
-    "card": "#112634",
+    "card": "#112634e8",
     "homeGlow": "#48c6d418",
     "border": "#21445488",
     "cardBorder": "#2c586b88",
     "sidebarStrong": "#091822",
-    "cardStrong": "#0f2330",
+    "cardStrong": "#0f2330f7",
     "borderStrong": "#35667acc",
     "cardBorderStrong": "#427b92cc",
 
