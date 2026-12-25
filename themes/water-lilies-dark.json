@@ -10,12 +10,12 @@
     "primaryForeground": "#0a1728",
     "codeForeground": "#88ded6",
 
-    // Crisp sapphire-twilight sidebar + subtle 91% translucent cards
-    "sidebar": "#122136",
+    // 91% translucent sapphire sidebar & cards + whisper-soft divider
+    "sidebar": "#101e32e8",
     "card": "#182b44e8",
     "homeGlow": "#5298e01e",
-    "border": "#2e4a6e88",
-    "cardBorder": "#3c5e8888",
+    "border": "#2e4a6e3e",
+    "cardBorder": "#3c5e8872",
     "sidebarStrong": "#0f1c2e",
     "cardStrong": "#15253cf7",
     "borderStrong": "#466e9ecc",

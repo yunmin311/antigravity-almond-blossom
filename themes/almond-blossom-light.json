@@ -10,12 +10,12 @@
     "primaryForeground": "#f7fdfd",
     "codeForeground": "#08535f",
 
-    // Crisp celadon sidebar + subtle 91% translucent porcelain cards (no text bleed-through)
-    "sidebar": "#c9e4e6",
+    // 91% translucent sidebar & cards + whisper-soft divider for seamless transition into canvas
+    "sidebar": "#cde6e8e8",
     "card": "#ebf6f5e8",
     "homeGlow": "#7bcdd61a",
-    "border": "#8ec0c750",
-    "cardBorder": "#8ec0c740",
+    "border": "#6caeb828",
+    "cardBorder": "#8ec0c73a",
     "sidebarStrong": "#bedde0",
     "cardStrong": "#f2fafaf7",
     "borderStrong": "#6aa6ae88",
