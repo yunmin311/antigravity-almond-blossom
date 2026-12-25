@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 980" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <!-- Delicate carved moonlit Water Lily (Dark Pond Nocturne edition) -->
+    <g id="carvedLotus">
+      <path d="M0,2 C-7,-1 -13,-6 -14,-11 C-9,-10 -4,-6 0,0 Z" fill="#dcd8ff" fill-opacity="0.18" stroke="#b5b0f8" stroke-width="0.85"/>
+      <path d="M0,2 C7,-1 13,-6 14,-11 C9,-10 4,-6 0,0 Z" fill="#dcd8ff" fill-opacity="0.18" stroke="#b5b0f8" stroke-width="0.85"/>
+      <path d="M0,1 C-6,-4 -9,-11 -7,-16 C-3,-13 -1,-7 0,0 Z" fill="#f7c8dc" fill-opacity="0.24" stroke="#f2a2c0" stroke-width="0.85"/>
+      <path d="M0,1 C6,-4 9,-11 7,-16 C3,-13 1,-7 0,0 Z" fill="#f7c8dc" fill-opacity="0.24" stroke="#f2a2c0" stroke-width="0.85"/>
+      <path d="M0,1 C-3.6,-5 -3.6,-13 0,-18 C3.6,-13 3.6,-5 0,1 Z" fill="#f5f3ff" fill-opacity="0.30" stroke="#e4e2ff" stroke-width="0.9"/>
+      <circle cx="0" cy="-2" r="1.8" fill="#f2c87a"/>
+      <path d="M-12,5.5 Q0,8.2 12,5.5" fill="none" stroke="#9b96f2" stroke-width="0.75" stroke-opacity="0.46" stroke-linecap="round"/>
+    </g>
+
+    <!-- Carved moonlit Lily Pad -->
+    <g id="carvedPad">
+      <path d="M0,0 L10,-3.5 A11,7.2 0 1,1 7.5,-6.2 Z" fill="#72d8b4" fill-opacity="0.16" stroke="#76dbb6" stroke-width="0.85"/>
+      <path d="M0,0 L-8,1.5 M0,0 L-5,-4.5 M0,0 L-3,5.2" fill="none" stroke="#76dbb6" stroke-width="0.6" stroke-opacity="0.45" stroke-linecap="round"/>
+    </g>
+
+    <!-- Concentric moonlit pond ripple -->
+    <g id="waterRipple">
+      <ellipse cx="0" cy="0" rx="13" ry="4.5" fill="none" stroke="#9b96f2" stroke-width="0.75" stroke-opacity="0.40"/>
+      <ellipse cx="0" cy="0" rx="6.5" ry="2.2" fill="none" stroke="#f098b8" stroke-width="0.7" stroke-opacity="0.50"/>
+    </g>
+  </defs>
+
+  <style>
+    .g {
+      font-family: 'DejaVu Sans Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+      user-select: none;
+    }
+    .lg { font-size: 15px; }
+    .md { font-size: 13px; }
+    .sm { font-size: 11px; }
+
+    .ink-iris { fill: #b8b4fa; }
+    .ink-rose { fill: #f4a2c0; }
+    .ink-sage { fill: #7ae0bc; }
+    .ink-gold { fill: #f4cc82; }
+
+    .r1 { animation: pondA 14s ease-in-out 0.0s infinite; }
+    .r2 { animation: pondB 14s ease-in-out 2.2s infinite; }
+    .r3 { animation: pondA 14s ease-in-out 4.4s infinite; }
+    .r4 { animation: pondB 14s ease-in-out 6.6s infinite; }
+    .r5 { animation: pondA 14s ease-in-out 8.8s infinite; }
+    .r6 { animation: pondB 14s ease-in-out 11.0s infinite; }
+
+    @keyframes pondA {
+      0%, 100% { transform: translate(0px, 0px); opacity: 0.28; }
+      48%      { transform: translate(3.5px, 2.5px); opacity: 0.90; }
+      80%      { transform: translate(-1.5px, 1px); opacity: 0.44; }
+    }
+    @keyframes pondB {
+      0%, 100% { transform: translate(0px, 0px); opacity: 0.24; }
+      52%      { transform: translate(-3.5px, -2px); opacity: 0.86; }
+      82%      { transform: translate(1.5px, -1px); opacity: 0.40; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .r1, .r2, .r3, .r4, .r5, .r6 { animation: none; opacity: 0.56; }
+    }
+  </style>
+
+  <!-- Box-free transparent Water Lilies carved pond margins (outer 3rem gutters only) -->
+
+  <!-- Top corner gentle water-arc flourishes -->
+  <g opacity="0.64">
+    <path d="M10,44 C12,18 22,12 46,14" fill="none" stroke="#9b96f2" stroke-width="0.95" stroke-linecap="round"/>
+    <use href="#waterRipple" transform="translate(26,26) scale(0.75)"/>
+    <path d="M910,44 C908,18 898,12 874,14" fill="none" stroke="#9b96f2" stroke-width="0.95" stroke-linecap="round"/>
+    <use href="#waterRipple" transform="translate(894,26) scale(0.75)"/>
+  </g>
+
+  <!-- LEFT 3rem GUTTER -->
+  <g class="r1">
+    <use href="#carvedLotus" transform="translate(24,104) scale(0.95)"/>
+    <text x="12" y="136" class="g sm ink-iris">≈</text>
+    <text x="29" y="154" class="g sm ink-rose">∘</text>
+  </g>
+
+  <g class="r2">
+    <text x="17" y="231" class="g lg ink-rose">❁</text>
+    <use href="#carvedPad" transform="translate(24,268) rotate(-14) scale(0.92)"/>
+    <text x="12" y="298" class="g sm ink-sage">◌</text>
+  </g>
+
+  <g class="r3">
+    <text x="13" y="388" class="g md ink-iris">◎</text>
+    <use href="#carvedLotus" transform="translate(24,436) scale(0.88)"/>
+    <text x="11" y="472" class="g sm ink-gold">✧</text>
+    <text x="28" y="492" class="g sm ink-iris">≈</text>
+  </g>
+
+  <g class="r4">
+    <text x="22" y="578" class="g md ink-rose">❃</text>
+    <use href="#waterRipple" transform="translate(23,612) scale(0.95)"/>
+    <text x="14" y="646" class="g sm ink-sage">∘</text>
+    <text x="28" y="668" class="g sm ink-iris">·</text>
+  </g>
+
+  <g class="r5">
+    <use href="#carvedPad" transform="translate(23,748) rotate(18) scale(0.90)"/>
+    <use href="#carvedLotus" transform="translate(23,794) scale(0.90)"/>
+    <text x="12" y="832" class="g sm ink-gold">✦</text>
+  </g>
+
+  <g class="r6">
+    <text x="20" y="902" class="g md ink-iris">❁</text>
+    <text x="11" y="928" class="g sm ink-sage">≈</text>
+    <text x="28" y="944" class="g sm ink-rose">∘</text>
+  </g>
+
+  <!-- RIGHT 3rem GUTTER -->
+  <g class="r2">
+    <use href="#carvedLotus" transform="translate(895,124) scale(0.95)"/>
+    <text x="899" y="158" class="g sm ink-iris">≈</text>
+    <text x="883" y="178" class="g sm ink-gold">✧</text>
+  </g>
+
+  <g class="r3">
+    <text x="887" y="263" class="g lg ink-rose">❃</text>
+    <use href="#carvedPad" transform="translate(895,302) rotate(155) scale(0.92)"/>
+    <text x="898" y="334" class="g sm ink-sage">◌</text>
+  </g>
+
+  <g class="r4">
+    <text x="895" y="424" class="g md ink-iris">◎</text>
+    <use href="#carvedLotus" transform="translate(894,472) scale(0.88)"/>
+    <text x="883" y="508" class="g sm ink-rose">∘</text>
+    <text x="899" y="528" class="g sm ink-iris">≈</text>
+  </g>
+
+  <g class="r5">
+    <text x="886" y="616" class="g md ink-gold">❁</text>
+    <use href="#waterRipple" transform="translate(895,652) scale(0.95)"/>
+    <text x="884" y="688" class="g sm ink-sage">·</text>
+    <text x="898" y="708" class="g sm ink-iris">∘</text>
+  </g>
+
+  <g class="r6">
+    <use href="#carvedPad" transform="translate(895,786) rotate(196) scale(0.90)"/>
+    <use href="#carvedLotus" transform="translate(895,834) scale(0.90)"/>
+    <text x="883" y="872" class="g sm ink-rose">✦</text>
+  </g>
+
+  <g class="r1">
+    <text x="892" y="932" class="g sm ink-iris">≈</text>
+    <text x="882" y="950" class="g sm ink-gold">✧</text>
+  </g>
+</svg>

@@ -2,22 +2,34 @@
   <img src="./assets/logo.svg" width="64" height="64" alt="Almond Blossom Glass" />
   <h2 align="center">Almond Blossom Glass</h2>
   <p align="center">
-    Light & Dark theme for Google Antigravity, drawn from Van Gogh's <em>Almond Blossom</em> (1890).<br />
-    <sub>梵高《盛开的杏花》主题 · 亮暗双模式 · 动态花朵微粒与无边框阅读雕花</sub>
+    Botanical masterpiece themes for Google Antigravity — Van Gogh's <em>Almond Blossom</em> (1890) &amp; Monet's <em>Water Lilies</em> (1905).<br />
+    <sub>花卉名画系列主题包 · 亮暗双模式 · 动态花朵微粒与无边框阅读雕花</sub>
   </p>
 </div>
 
-## Preview
+## Editions
+
+### 01 · Almond Blossom Glass — Van Gogh (1890)
 
 **Dark — Nocturne Teal**
 
-![Dark Mode Wallpaper](./assets/chat-dark.webp)
+![Almond Blossom Dark](./assets/chat-dark.webp)
 
 **Light — Daylight Cerulean**
 
-![Light Mode Wallpaper](./assets/chat-light.webp)
+![Almond Blossom Light](./assets/chat-light.webp)
 
-<sub>Real desktop screen-recording GIFs will replace the static wallpaper previews in the next update.</sub>
+### 02 · Water Lilies Glass — Monet (1905)
+
+**Dark — Pond Nocturne**
+
+![Water Lilies Dark](./assets/water-lilies-chat-dark.webp)
+
+**Light — Giverny Mist**
+
+![Water Lilies Light](./assets/water-lilies-chat-light.webp)
+
+<sub>Real desktop screen-recording GIFs will replace the raw wallpaper previews once captured.</sub>
 
 ---
 
@@ -35,23 +47,23 @@ git clone https://github.com/yunmin311/antigravity-almond-blossom.git ~/.gemini/
 git clone https://github.com/yunmin311/antigravity-almond-blossom.git "$env:USERPROFILE\.gemini\config\plugins\almond-blossom-glass"
 ```
 
-Open **Plugins → Almond Blossom Glass**, click **Apply** under **Themes**, and switch between Light and Dark anytime in **Settings → Appearance → Preset**.
+Open **Plugins → Almond Blossom Glass**, click **Apply** under **Themes**, and switch between **Almond Blossom Glass** and **Water Lilies Glass** (Light / Dark) anytime in **Settings → Appearance → Preset**.
 
 ---
 
-## Palette
+## Palettes
 
-| Role | Light | Dark |
+| Role | Almond Blossom (Light / Dark) | Water Lilies (Light / Dark) |
 | :--- | :--- | :--- |
-| Background | `#d9ecec` | `#08141c` |
-| Sidebar | `#c9e4e6` | `#0c1d28` |
-| Surface / Card | `#ebf6f5` | `#112634` |
-| Foreground | `#0d232a` | `#eef8f9` |
-| Primary | `#0b6e7d` | `#58d4dc` |
-| Code | `#08535f` | `#88eee8` |
-| Link | `#09627a` | `#74dceb` |
+| Background | `#d9ecec` / `#08141c` | `#e3e8f2` / `#0d111e` |
+| Sidebar | `#c9e4e6` / `#0c1d28` | `#d6deec` / `#12182a` |
+| Surface / Card | `#ebf6f5` / `#112634` | `#f0f3f9` / `#182036` |
+| Foreground | `#0d232a` / `#eef8f9` | `#171e30` / `#edf0fa` |
+| Primary | `#0b6e7d` / `#58d4dc` | `#524fa3` / `#9b96f2` |
+| Code | `#08535f` / `#88eee8` | `#44428c` / `#b5b1fa` |
+| Link | `#09627a` / `#74dceb` | `#3f539e` / `#98b8ff` |
 
-All text, code, and status pairings meet WCAG AA contrast requirements. Full 18-token Prism syntax highlighting is included for both modes.
+Every edition includes 18 WCAG AA UI tokens, 18 Prism syntax tokens, a fast single-frame Home wallpaper, a 20-frame seamless animated Chat wallpaper, and a bespoke box-free 60fps carved floral SVG reading-column overlay (`chatColumn`).
 
 ---
 
@@ -60,27 +72,29 @@ All text, code, and status pairings meet WCAG AA contrast requirements. Full 18-
 ```text
 ├── plugin.json
 ├── themes/
-│   ├── almond-blossom-light.json
-│   └── almond-blossom-dark.json
+│   ├── almond-blossom-light.json / almond-blossom-dark.json
+│   └── water-lilies-light.json   / water-lilies-dark.json
 └── assets/
     ├── logo.svg
-    ├── home-light.webp / home-dark.webp        # Fast single-frame Home canvases
-    ├── chat-light.webp / chat-dark.webp        # 20-frame seamless animated Chat canvases
-    └── chat-column-light.svg / dark.svg        # Box-free 60fps carved floral margins
+    ├── home-*.webp / water-lilies-home-*.webp             # Fast single-frame Home canvases
+    ├── chat-*.webp / water-lilies-chat-*.webp             # 20-frame animated Chat canvases
+    └── chat-column-*.svg / water-lilies-column-*.svg      # Box-free 60fps carved botanical margins
 ```
 
 ---
 
 ## Roadmap
 
-- [ ] Real desktop screen-recording GIF previews (Dark & Light)
-- [ ] Botanical Theme Series — unified floral design language across multiple flower editions & bespoke ASCII margin motifs
-- [ ] Multi-harness adapters — bringing the botanical theme language to other agent interfaces (e.g. Codex CLI / compatible hosts)
+- [x] Edition 01 — Van Gogh *Almond Blossom* (Light & Dark)
+- [x] Edition 02 — Monet *Water Lilies* (Light & Dark, bespoke lotus & ripple ornaments)
+- [ ] Real desktop screen-recording GIF previews
+- [ ] Additional botanical editions (e.g. Van Gogh *Irises*, *Sunflowers*)
+- [ ] Multi-harness theme adapters for other agent interfaces
 - [ ] Antigravity Official Marketplace submission
 
 ---
 
 ## Credits
 
-- Base artwork: Vincent van Gogh, *Almond Blossom* (1890), Public Domain.
+- Base artworks: Vincent van Gogh, *Almond Blossom* (1890) & Claude Monet, *Nymphéas* (1905), Public Domain (Wikimedia Commons).
 - License: [MIT](./LICENSE) © 2026 [yunmin311](https://github.com/yunmin311).
