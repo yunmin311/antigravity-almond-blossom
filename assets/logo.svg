@@ -1,98 +1,82 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
   <defs>
-    <!-- Rich Van Gogh cerulean-to-Prussian glass sky backdrop -->
-    <linearGradient id="sky" x1="12%" y1="6%" x2="88%" y2="96%">
-      <stop offset="0%" stop-color="#0e3b49"/>
-      <stop offset="48%" stop-color="#257b8b"/>
-      <stop offset="100%" stop-color="#76c5cc"/>
+    <!-- Clean architectural obsidian-slate base (zero gaudy gradient) -->
+    <linearGradient id="squircleRim" x1="25%" y1="0%" x2="75%" y2="100%">
+      <stop offset="0%" stop-color="#e8fbff" stop-opacity="0.36"/>
+      <stop offset="35%" stop-color="#8de2ea" stop-opacity="0.14"/>
+      <stop offset="75%" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#c4f3f7" stop-opacity="0.16"/>
     </linearGradient>
 
-    <!-- Apple-grade crystal glass dome sheen -->
-    <linearGradient id="domeSheen" x1="0%" y1="0%" x2="80%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.56"/>
-      <stop offset="32%" stop-color="#e4fbff" stop-opacity="0.16"/>
-      <stop offset="56%" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#b8f4f8" stop-opacity="0.18"/>
-    </linearGradient>
-
-    <!-- Translucent diagonal optical glass refraction band -->
-    <linearGradient id="prismRay" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="42%" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.34"/>
-      <stop offset="52%" stop-color="#ffffff" stop-opacity="0.10"/>
-      <stop offset="58%" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
-    </linearGradient>
-
-    <!-- Porcelain almond petal with subtle warm blush inner glow -->
-    <radialGradient id="petalMain" cx="50%" cy="76%" r="68%">
-      <stop offset="0%" stop-color="#f7dedf"/>
-      <stop offset="42%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#dff2f1"/>
+    <!-- Soft ambient optical caustics cast by the glass flower onto the obsidian slate -->
+    <radialGradient id="caustic" cx="50%" cy="50%" r="44%">
+      <stop offset="0%" stop-color="#7ce4ec" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#3aa8b8" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0c1419" stop-opacity="0"/>
     </radialGradient>
 
-    <radialGradient id="stamenGlow" cx="50%" cy="50%" r="55%">
-      <stop offset="0%" stop-color="#ffe7a3"/>
-      <stop offset="65%" stop-color="#e8b04b"/>
-      <stop offset="100%" stop-color="#b56c1d"/>
+    <!-- Translucent crystal-glass petal fills (3 subtle harmonious glass tints) -->
+    <linearGradient id="petalIce" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.62"/>
+      <stop offset="48%" stop-color="#bceef2" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#65cdd8" stop-opacity="0.14"/>
+    </linearGradient>
+
+    <linearGradient id="petalAqua" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#e6fbfc" stop-opacity="0.54"/>
+      <stop offset="50%" stop-color="#7ad9e4" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#2c8d9e" stop-opacity="0.14"/>
+    </linearGradient>
+
+    <linearGradient id="petalBlush" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#fff7f0" stop-opacity="0.58"/>
+      <stop offset="52%" stop-color="#d8eef0" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#74cdd6" stop-opacity="0.14"/>
+    </linearGradient>
+
+    <!-- Crisp Fresnel specular glass rim highlight on each petal -->
+    <linearGradient id="petalRim" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="45%" stop-color="#c8f6fa" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#7ad9e4" stop-opacity="0.14"/>
+    </linearGradient>
+
+    <!-- Luminous warm champagne-pearl refractive center glow -->
+    <radialGradient id="prismCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff4d6" stop-opacity="0.95"/>
+      <stop offset="38%" stop-color="#f2c879" stop-opacity="0.46"/>
+      <stop offset="100%" stop-color="#7ce4ec" stop-opacity="0"/>
     </radialGradient>
 
-    <clipPath id="tileClip">
-      <rect x="13" y="13" width="102" height="102" rx="26"/>
-    </clipPath>
+    <!-- Sculpted asymmetric glass-lens petal path -->
+    <path id="glassPetalShape" d="M 1,-4.5 C 14,-8.5 24,-22 16,-34 C 9,-42 -8,-37 -10.5,-21.5 C -12,-11.5 -5.5,-4.5 1,-4.5 Z"/>
   </defs>
 
-  <!-- Main squircle crystal tile with 10% empty margin -->
-  <g clip-path="url(#tileClip)">
-    <rect x="13" y="13" width="102" height="102" fill="url(#sky)"/>
+  <!-- Solid matte obsidian squircle with whisper-fine glass bevel rim -->
+  <rect x="12" y="12" width="104" height="104" rx="26" fill="#0c151b"/>
+  <rect x="12" y="12" width="104" height="104" rx="26" fill="url(#caustic)"/>
+  <rect x="12.75" y="12.75" width="102.5" height="102.5" rx="25.25" fill="none" stroke="url(#squircleRim)" stroke-width="1.4"/>
 
-    <!-- Whisper-soft Van Gogh impasto sky brush curves -->
-    <path d="M12 40 C38 30, 62 46, 118 32" fill="none" stroke="#a6e3e8" stroke-opacity="0.22" stroke-width="5" stroke-linecap="round"/>
-    <path d="M10 92 C44 82, 74 96, 118 82" fill="none" stroke="#d4f6f7" stroke-opacity="0.20" stroke-width="6" stroke-linecap="round"/>
-
-    <!-- Sculpted gnarled Van Gogh almond branch -->
-    <path d="M16 102 C36 90, 50 76, 67 62 C80 51, 95 45, 114 40" fill="none" stroke="#132e36" stroke-width="5.2" stroke-linecap="round"/>
-    <path d="M16 102 C36 90, 50 76, 67 62 C80 51, 95 45, 114 40" fill="none" stroke="#366168" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.65"/>
-    <path d="M52 75 C46 61, 41 49, 36 37" fill="none" stroke="#183841" stroke-width="3.2" stroke-linecap="round"/>
-    <path d="M78 54 C85 43, 91 34, 96 26" fill="none" stroke="#183841" stroke-width="2.4" stroke-linecap="round"/>
-
-    <!-- Secondary small almond bud on upper twig -->
-    <g transform="translate(36 37) rotate(-22)">
-      <ellipse cx="0" cy="-6" rx="4.5" ry="7.2" fill="url(#petalMain)" opacity="0.92"/>
-      <ellipse cx="5.2" cy="-1.5" rx="4.2" ry="6.5" transform="rotate(64 5.2 -1.5)" fill="url(#petalMain)" opacity="0.88"/>
-      <ellipse cx="-5.2" cy="-1.5" rx="4.2" ry="6.5" transform="rotate(-64 -5.2 -1.5)" fill="url(#petalMain)" opacity="0.88"/>
-      <circle cx="0" cy="0" r="2.3" fill="url(#stamenGlow)"/>
+  <!-- Sculptural 5-fold overlapping translucent glass-lens blossom -->
+  <g transform="translate(64 64.5)">
+    <g transform="rotate(0)">
+      <use href="#glassPetalShape" fill="url(#petalIce)" stroke="url(#petalRim)" stroke-width="1.1"/>
+    </g>
+    <g transform="rotate(72)">
+      <use href="#glassPetalShape" fill="url(#petalAqua)" stroke="url(#petalRim)" stroke-width="1.1"/>
+    </g>
+    <g transform="rotate(144)">
+      <use href="#glassPetalShape" fill="url(#petalBlush)" stroke="url(#petalRim)" stroke-width="1.1"/>
+    </g>
+    <g transform="rotate(216)">
+      <use href="#glassPetalShape" fill="url(#petalAqua)" stroke="url(#petalRim)" stroke-width="1.1"/>
+    </g>
+    <g transform="rotate(288)">
+      <use href="#glassPetalShape" fill="url(#petalIce)" stroke="url(#petalRim)" stroke-width="1.1"/>
     </g>
 
-    <!-- Hero five-petal translucent porcelain almond blossom -->
-    <g transform="translate(68 62) rotate(-8)">
-      <!-- Subtle soft drop-shadow on glass -->
-      <circle cx="1.5" cy="2.5" r="23" fill="#092129" fill-opacity="0.22"/>
-      <path d="M0,-4 C-9,-10 -11,-24 0,-27 C11,-24 9,-10 0,-4 Z" fill="url(#petalMain)" stroke="#a7d7da" stroke-width="0.7"/>
-      <path d="M0,-4 C-9,-10 -11,-24 0,-27 C11,-24 9,-10 0,-4 Z" transform="rotate(72)" fill="url(#petalMain)" stroke="#a7d7da" stroke-width="0.7"/>
-      <path d="M0,-4 C-9,-10 -11,-24 0,-27 C11,-24 9,-10 0,-4 Z" transform="rotate(144)" fill="url(#petalMain)" stroke="#a7d7da" stroke-width="0.7"/>
-      <path d="M0,-4 C-9,-10 -11,-24 0,-27 C11,-24 9,-10 0,-4 Z" transform="rotate(216)" fill="url(#petalMain)" stroke="#a7d7da" stroke-width="0.7"/>
-      <path d="M0,-4 C-9,-10 -11,-24 0,-27 C11,-24 9,-10 0,-4 Z" transform="rotate(288)" fill="url(#petalMain)" stroke="#a7d7da" stroke-width="0.7"/>
-      <!-- Stamen crown -->
-      <circle cx="0" cy="0" r="5.6" fill="url(#stamenGlow)"/>
-      <circle cx="0" cy="-7.2" r="1.15" fill="#fff0b8"/>
-      <circle cx="6.8" cy="-2.2" r="1.15" fill="#fff0b8"/>
-      <circle cx="4.2" cy="5.8" r="1.15" fill="#fff0b8"/>
-      <circle cx="-4.2" cy="5.8" r="1.15" fill="#fff0b8"/>
-      <circle cx="-6.8" cy="-2.2" r="1.15" fill="#fff0b8"/>
-    </g>
-
-    <!-- Diagonal crystal glass reflection + dome specular highlight -->
-    <rect x="13" y="13" width="102" height="102" fill="url(#prismRay)"/>
-    <rect x="13" y="13" width="102" height="102" fill="url(#domeSheen)"/>
-
-    <!-- Tiny crisp floral starlight glints on glass -->
-    <text x="93" y="34" font-family="'DejaVu Sans Mono', monospace" font-size="11" fill="#fff4cf" fill-opacity="0.95">✦</text>
-    <text x="27" y="75" font-family="'DejaVu Sans Mono', monospace" font-size="10" fill="#e6fbfc" fill-opacity="0.86">✧</text>
-    <text x="91" y="96" font-family="'DejaVu Sans Mono', monospace" font-size="11" fill="#e6fbfc" fill-opacity="0.88">∘</text>
+    <!-- Refractive optical glass prism aperture at center -->
+    <circle cx="0" cy="0" r="12.5" fill="url(#prismCore)"/>
+    <circle cx="0" cy="0" r="3.4" fill="#fff7e2" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.90" stroke-width="0.9"/>
   </g>
-
-  <!-- Crisp luminous crystal-glass squircle rim -->
-  <rect x="13.75" y="13.75" width="100.5" height="100.5" rx="25.25" fill="none" stroke="#dcf9fc" stroke-opacity="0.68" stroke-width="1.5"/>
 </svg>
