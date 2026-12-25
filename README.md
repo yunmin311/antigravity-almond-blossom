@@ -1,16 +1,11 @@
-<p align="center">
-  <img src="./assets/logo.svg" width="76" height="76" alt="Almond Blossom Glass" />
-</p>
-
-<h1 align="center">Almond Blossom Glass</h1>
-
-<p align="center">
-  A paired Light & Dark theme for Google Antigravity, drawn from Van Gogh's <em>Almond Blossom</em> (1890).
-  <br />
-  <sub>梵高《盛开的杏花》主题插件 · 亮暗双模式 · 动态花朵微粒与无边框阅读雕花</sub>
-</p>
-
-<br />
+<div align="center">
+  <img src="./assets/logo.svg" width="64" height="64" alt="Almond Blossom Glass" />
+  <h2 align="center">Almond Blossom Glass</h2>
+  <p align="center">
+    Light & Dark theme for Google Antigravity, drawn from Van Gogh's <em>Almond Blossom</em> (1890).<br />
+    <sub>梵高《盛开的杏花》主题 · 亮暗双模式 · 动态花朵微粒与无边框阅读雕花</sub>
+  </p>
+</div>
 
 ## Preview
 
