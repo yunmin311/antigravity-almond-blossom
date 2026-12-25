@@ -56,7 +56,7 @@ Open **Plugins → Flora Atelier**, click **Apply** under **Themes**, and switch
 | Role | Almond Blossom (Light / Dark) | Water Lilies (Light / Dark) |
 | :--- | :--- | :--- |
 | Background | `#d9ecec` / `#08141c` | `#dceaf5` / `#0d1828` |
-| Sidebar | `#c9e4e6` / `#0c1d28` | `#cde0f0` / `#122136` |
+| Sidebar | `#cde6e8e8` / `#0b1c27e8` | `#d1e2f1e8` / `#101e32e8` |
 | Surface / Card | `#ebf6f5e8` / `#112634e8` | `#eef5fbe8` / `#182b44e8` |
 | Foreground | `#0d232a` / `#eef8f9` | `#102033` / `#ecf3fb` |
 | Primary | `#0b6e7d` / `#58d4dc` | `#265f9c` / `#6eb4f4` |
