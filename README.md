@@ -2,8 +2,8 @@
   <img src="./assets/logo.svg" width="64" height="64" alt="Flora Atelier" />
   <h2 align="center">Flora Atelier</h2>
   <p align="center">
-    Botanical masterpiece themes for Google Antigravity — Van Gogh's <em>Almond Blossom</em> (1890), Monet's <em>Water Lilies</em> (1906) &amp; Van Gogh's <em>Irises</em> (1889).<br />
-    <sub>花卉名画主题画室 · 原生横向笔触 · 亮暗双模式 · 侧栏零碰撞定制阅读边栏动效</sub>
+    Botanical masterpiece themes for Google Antigravity — Van Gogh's <em>Almond Blossom</em> (1890), Monet's <em>Water Lilies</em> (1906), Van Gogh's <em>Irises</em> (1889) &amp; Hermann Urban's <em>Sunflowers</em> (1924).<br />
+    <sub>花卉名画主题画室 · 四大名画 · 亮暗双模式 · 顺画赋活 ASCII 动效与侧栏零碰撞阅读雕花</sub>
   </p>
 </div>
 
@@ -39,6 +39,16 @@
 
 ![Irises Light](./assets/irises-chat-light.webp)
 
+### 04 · Sunflowers — Hermann Urban (1924)
+
+**Dark — Sunset Terracotta**
+
+![Sunflowers Dark](./assets/sunflowers-chat-dark.webp)
+
+**Light — Apricot Amber**
+
+![Sunflowers Light](./assets/sunflowers-chat-light.webp)
+
 <sub>Real desktop screen-recording GIFs will replace the raw wallpaper previews once captured.</sub>
 
 ---
@@ -57,23 +67,23 @@ git clone https://github.com/yunmin311/antigravity-flora-atelier.git ~/.gemini/c
 git clone https://github.com/yunmin311/antigravity-flora-atelier.git "$env:USERPROFILE\.gemini\config\plugins\flora-atelier"
 ```
 
-Open **Plugins → Flora Atelier**, click **Apply** under **Themes**, and switch between **Almond Blossom**, **Water Lilies**, and **Irises** (Light / Dark) anytime in **Settings → Appearance → Preset**.
+Open **Plugins → Flora Atelier**, click **Apply** under **Themes**, and switch between **Almond Blossom**, **Water Lilies**, **Irises**, and **Sunflowers** (Light / Dark) anytime in **Settings → Appearance → Preset**.
 
 ---
 
 ## Palettes
 
-| Role | Almond Blossom (Light / Dark) | Water Lilies (Light / Dark) | Irises (Light / Dark) |
-| :--- | :--- | :--- | :--- |
-| Background | `#d9ecec` / `#08141c` | `#dceaf5` / `#0d1828` | `#f1f4fa` / `#0d1324` |
-| Sidebar | `#cde6e8e8` / `#0b1c27e8` | `#d1e2f1e8` / `#101e32e8` | `#e8edf8e8` / `#10182ce8` |
-| Surface / Card | `#ebf6f5e8` / `#112634e8` | `#eef5fbe8` / `#182b44e8` | `#f8faffe8` / `#151f38e8` |
-| Foreground | `#0d232a` / `#eef8f9` | `#102033` / `#ecf3fb` | `#161e36` / `#ebf0fc` |
-| Primary | `#0b6e7d` / `#58d4dc` | `#265f9c` / `#6eb4f4` | `#324bb8` / `#7d99ff` |
-| Code | `#08535f` / `#88eee8` | `#1d5185` / `#88ded6` | `#264296` / `#9bb6ff` |
-| Link | `#09627a` / `#74dceb` | `#1f5b9e` / `#7ec2ff` | `#2b45b0` / `#8eaaff` |
+| Role | Almond Blossom (L / D) | Water Lilies (L / D) | Irises (L / D) | Sunflowers (L / D) |
+| :--- | :--- | :--- | :--- | :--- |
+| Background | `#d9ecec` / `#08141c` | `#dceaf5` / `#0d1828` | `#f1f4fa` / `#0d1324` | `#f8ede3` / `#180e09` |
+| Sidebar (91%) | `#cde6e8e8` / `#0b1c27e8` | `#d1e2f1e8` / `#101e32e8` | `#e8edf8e8` / `#10182ce8` | `#f2ded0e8` / `#23130be8` |
+| Card (91%) | `#ebf6f5e8` / `#112634e8` | `#eef5fbe8` / `#182b44e8` | `#f8faffe8` / `#151f38e8` | `#fdf6f0e8` / `#2a180fe8` |
+| Foreground | `#0d232a` / `#eef8f9` | `#102033` / `#ecf3fb` | `#161e36` / `#ebf0fc` | `#2a160c` / `#fceddf` |
+| Primary | `#0b6e7d` / `#58d4dc` | `#265f9c` / `#6eb4f4` | `#324bb8` / `#7d99ff` | `#c24f16` / `#f28844` |
+| Code | `#08535f` / `#88eee8` | `#1d5185` / `#88ded6` | `#264296` / `#9bb6ff` | `#9c3d0e` / `#f8a66c` |
+| Link | `#09627a` / `#74dceb` | `#1f5b9e` / `#7ec2ff` | `#2b45b0` / `#8eaaff` | `#b54612` / `#f69858` |
 
-Every edition includes 18 WCAG AA UI tokens, 18 Prism syntax tokens, a fast single-frame Home canvas, a 20-frame seamless animated Chat canvas with adaptive center readability, and a sidebar-safe right-anchored 60fps SVG reading margin (`chatColumn`) using nested responsive viewports so animations never collide with an expanded left sidebar.
+Every edition includes 18 WCAG AA UI tokens, 18 Prism syntax tokens, a fast single-frame Home canvas, a 20-frame seamless animated Chat canvas with adaptive center readability and bespoke painting-aware botanical ASCII motion, and dual-side sidebar-safe 60fps carved SVG reading margins (`chatColumn`).
 
 ---
 
@@ -84,21 +94,23 @@ Every edition includes 18 WCAG AA UI tokens, 18 Prism syntax tokens, a fast sing
 ├── themes/
 │   ├── almond-blossom-light.json / almond-blossom-dark.json
 │   ├── water-lilies-light.json   / water-lilies-dark.json
-│   └── irises-light.json         / irises-dark.json
+│   ├── irises-light.json         / irises-dark.json
+│   └── sunflowers-light.json     / sunflowers-dark.json
 └── assets/
     ├── logo.svg
     ├── *home-*.webp       # Fast single-frame native-landscape Home canvases
     ├── *chat-*.webp       # 20-frame seamless animated Chat canvases
-    └── *column-*.svg      # Sidebar-safe right-anchored 60fps botanical margins
+    └── *column-*.svg      # Dual-side sidebar-safe 60fps botanical reading margins
 ```
 
 ---
 
 ## Roadmap
 
-- [x] Edition 01 — **Almond Blossom** (Van Gogh 1890, Light & Dark, engraved blossom breeze)
-- [x] Edition 02 — **Water Lilies** (Monet 1906, Light & Dark, buoyant lotus & expanding pond ripples)
-- [x] Edition 03 — **Irises** (Van Gogh 1889, Light & Dark, sculptural stained-glass iris petals & luminous dew bokeh)
+- [x] Edition 01 — **Almond Blossom** (Van Gogh 1890, Light & Dark, drifting spring blossom margins)
+- [x] Edition 02 — **Water Lilies** (Monet 1906, Light & Dark, floating lotus & expanding pond-ripple margins)
+- [x] Edition 03 — **Irises** (Van Gogh 1889, Light & Dark, asymmetric Provence iris wind-waves & lone white-iris halo)
+- [x] Edition 04 — **Sunflowers** (Hermann Urban 1924, Light & Dark, warm apricot-terracotta palette & painting-locked 3-bloom sunlit coronas)
 - [ ] Real desktop screen-recording GIF previews
 - [ ] Multi-harness theme adapters for other agent interfaces
 - [ ] Antigravity Official Marketplace submission
@@ -107,5 +119,9 @@ Every edition includes 18 WCAG AA UI tokens, 18 Prism syntax tokens, a fast sing
 
 ## Credits
 
-- Base artworks: Vincent van Gogh, *Almond Blossom* (1890), Claude Monet, *Water Lilies* (1906, Art Institute of Chicago), and Vincent van Gogh, *Irises* (1889, J. Paul Getty Museum), Public Domain (Wikimedia Commons).
+- Base artworks (Public Domain, Wikimedia Commons):
+  - Vincent van Gogh, *Almond Blossom* (1890)
+  - Claude Monet, *Water Lilies* (1906, Art Institute of Chicago)
+  - Vincent van Gogh, *Irises* (1889, J. Paul Getty Museum)
+  - Hermann Urban, *Sonnenblumen* (*Sunflowers*, 1924)
 - License: [MIT](./LICENSE) © 2026 [yunmin311](https://github.com/yunmin311).

@@ -1,0 +1,67 @@
+{
+  "id": "sunflowers-light",
+  "label": "Sunflowers",
+  "mode": "light",
+  "seeds": {
+    // Core opaque palette — Warm sunset apricot-linen & burnt terracotta-orange (never harsh yellow!)
+    "background": "#f8ede3",
+    "foreground": "#2a160c",
+    "primary": "#c24f16",
+    "primaryForeground": "#fff9f5",
+    "codeForeground": "#9c3d0e",
+
+    // 91% translucent cozy warm apricot-orange sidebar & peach-ivory cards
+    "sidebar": "#f2ded0e8",
+    "card": "#fdf6f0e8",
+    "homeGlow": "#e8783024",
+    "border": "#b85c2826",
+    "cardBorder": "#b85c2836",
+    "sidebarStrong": "#ebd0be",
+    "cardStrong": "#fffaf6f7",
+    "borderStrong": "#a44e1e84",
+    "cardBorderStrong": "#a44e1e7c",
+
+    // Semantic accents (WCAG AA >= 4.7:1)
+    "link": "#b54612",
+    "success": "#2e6b38",
+    "warning": "#9a4d08",
+    "error": "#b52f38"
+  },
+  "syntax": {
+    "comment": "#7a5b48",
+    "punctuation": "#634634",
+    "property": "#ad4514",
+    "deleted": "#b52f38",
+    "inserted": "#2e6b38",
+    "tag": "#b83f26",
+    "constant": "#9c4b0a",
+    "number": "#a84c0c",
+    "string": "#2d6938",
+    "attrName": "#b84c14",
+    "builtin": "#8c3b58",
+    "operator": "#6b4a38",
+    "variable": "#2f190e",
+    "attrValue": "#2d6938",
+    "keyword": "#c24f16",
+    "function": "#9e3f10",
+    "className": "#8c3b58",
+    "regex": "#8a4814"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/sunflowers-home-light.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/sunflowers-chat-light.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/sunflowers-column-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

@@ -1,18 +1,18 @@
 {
   "name": "flora-atelier",
   "displayName": "Flora Atelier",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "author": {
     "name": "yunmin311",
     "url": "https://github.com/yunmin311"
   },
   "homepage": "https://github.com/yunmin311/antigravity-flora-atelier",
   "repository": "https://github.com/yunmin311/antigravity-flora-atelier",
-  "description": "Botanical masterpiece theme studio for Antigravity — paired Light & Dark editions of Van Gogh's Almond Blossom (1890), Monet's Water Lilies (1906), and Van Gogh's Irises (1889), with native-landscape impasto canvases and sidebar-safe bespoke 60fps SVG reading margins.",
+  "description": "Botanical masterpiece theme studio for Antigravity — paired Light & Dark editions of Van Gogh's Almond Blossom (1890), Monet's Water Lilies (1906), Van Gogh's Irises (1889), and Hermann Urban's Sunflowers (1924), featuring crisp oil brushwork, painting-locked botanical ASCII effects, and dual-side sidebar-safe 60fps SVG reading margins.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
-    "帮我微调 Flora Atelier 中 Almond Blossom、Water Lilies 或 Irises 的面板透明度与配色",
-    "按照 Flora Atelier 设计语言新增第四套原生横向花卉名画主题",
+    "帮我微调 Flora Atelier 中任意一套主题的面板透明度、遮罩或配色",
+    "按照 Flora Atelier 的顺画赋活 ASCII 与原生横画规范，新增第五套名画花卉主题",
     "把我的真机录屏转换成高清 GIF 替换到 GitHub README 预览区"
   ]
 }

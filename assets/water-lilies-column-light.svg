@@ -1,102 +1,96 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="none">
-  <!-- Flora Atelier Edition 02 (Water Lilies): Zero-collision right-anchored Giverny pond physics -->
-  <svg x="942" y="0" width="58" height="1000" viewBox="0 0 58 1000" preserveAspectRatio="xMaxYMid meet">
-    <defs>
-      <g id="carvedLotus">
-        <path d="M0,2 C-7,-1 -13,-6 -14,-11 C-9,-10 -4,-6 0,0 Z" fill="#ffffff" fill-opacity="0.80" stroke="#265f9c" stroke-width="0.85"/>
-        <path d="M0,2 C7,-1 13,-6 14,-11 C9,-10 4,-6 0,0 Z" fill="#ffffff" fill-opacity="0.80" stroke="#265f9c" stroke-width="0.85"/>
-        <path d="M0,1 C-6,-4 -9,-11 -7,-16 C-3,-13 -1,-7 0,0 Z" fill="#fde3ea" fill-opacity="0.90" stroke="#b53a5a" stroke-width="0.85"/>
-        <path d="M0,1 C6,-4 9,-11 7,-16 C3,-13 1,-7 0,0 Z" fill="#fde3ea" fill-opacity="0.90" stroke="#b53a5a" stroke-width="0.85"/>
-        <path d="M0,1 C-3.6,-5 -3.6,-13 0,-18 C3.6,-13 3.6,-5 0,1 Z" fill="#ffffff" fill-opacity="0.92" stroke="#265f9c" stroke-width="0.9"/>
-        <circle cx="0" cy="-2" r="1.8" fill="#c48224"/>
-        <path d="M-12,5.5 Q0,8.2 12,5.5" fill="none" stroke="#265f9c" stroke-width="0.75" stroke-opacity="0.52" stroke-linecap="round"/>
-      </g>
-      <g id="carvedPad">
-        <path d="M0,0 L10,-3.5 A11,7.2 0 1,1 7.5,-6.2 Z" fill="#d8ece4" fill-opacity="0.68" stroke="#1b6f58" stroke-width="0.85"/>
-        <path d="M0,0 L-8,1.5 M0,0 L-5,-4.5 M0,0 L-3,5.2" fill="none" stroke="#1b6f58" stroke-width="0.6" stroke-opacity="0.50" stroke-linecap="round"/>
-      </g>
-      <g id="rippleRing">
-        <ellipse cx="0" cy="0" rx="14" ry="5.2" fill="none" stroke="#265f9c" stroke-width="0.85"/>
-        <ellipse cx="0" cy="0" rx="7.5" ry="2.8" fill="none" stroke="#b53a5a" stroke-width="0.7" stroke-opacity="0.72"/>
-      </g>
-    </defs>
-
-    <style>
-      .g { font-family: 'DejaVu Sans Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; user-select: none; }
-      .md { font-size: 13px; } .sm { font-size: 11px; }
-      .ink-azure { fill: #1f5a96; } .ink-rose { fill: #b03a58; }
-      .ink-sage  { fill: #1b6f58; } .ink-gold { fill: #945b14; }
-
-      .buoy-a { transform-box: fill-box; transform-origin: center; animation: lotusBuoyA 9.5s ease-in-out 0.0s infinite; }
-      .buoy-b { transform-box: fill-box; transform-origin: center; animation: lotusBuoyB 11.5s ease-in-out 2.6s infinite; }
-      .rip-1  { transform-box: fill-box; transform-origin: center; animation: rippleExpand 7.4s ease-out 0.0s infinite; }
-      .rip-2  { transform-box: fill-box; transform-origin: center; animation: rippleExpand 7.4s ease-out 2.5s infinite; }
-      .rip-3  { transform-box: fill-box; transform-origin: center; animation: rippleExpand 7.4s ease-out 5.0s infinite; }
-      .glint-1 { animation: waterGlint 6.4s ease-in-out 0.4s infinite; }
-      .glint-2 { animation: waterGlint 7.6s ease-in-out 3.1s infinite; }
-      .wavelet { animation: waveletSlide 8.5s ease-in-out infinite; }
-
-      @keyframes lotusBuoyA {
-        0%, 100% { transform: translate(0px, 0px) rotate(-4.5deg); opacity: 0.72; }
-        50%      { transform: translate(-2px, -4px) rotate(4.5deg); opacity: 0.96; }
-      }
-      @keyframes lotusBuoyB {
-        0%, 100% { transform: translate(0px, 0px) rotate(5deg); opacity: 0.66; }
-        50%      { transform: translate(2px, 3.5px) rotate(-4deg); opacity: 0.92; }
-      }
-      @keyframes rippleExpand {
-        0%   { transform: scale(0.55); opacity: 0.0; }
-        18%  { transform: scale(0.82); opacity: 0.80; }
-        85%  { transform: scale(1.40); opacity: 0.14; }
-        100% { transform: scale(1.50); opacity: 0.0; }
-      }
-      @keyframes waterGlint {
-        0%, 62%, 100% { opacity: 0.24; }
-        78%           { opacity: 0.96; }
-      }
-      @keyframes waveletSlide {
-        0%, 100% { transform: translateX(-3px); opacity: 0.36; }
-        50%      { transform: translateX(3px);  opacity: 0.82; }
-      }
-      @media (prefers-reduced-motion: reduce) {
-        .buoy-a, .buoy-b, .rip-1, .rip-2, .rip-3, .glint-1, .glint-2, .wavelet { animation: none; opacity: 0.62; }
-      }
-    </style>
-
-    <!-- Pond choreography strictly inside right 3rem margin (zero left-sidebar collision) -->
-    <g transform="translate(31, 108)">
-      <g class="buoy-a"><use href="#carvedLotus" transform="scale(0.98)"/></g>
-    </g>
-    <g class="wavelet"><text x="20" y="142" class="g sm ink-azure">∼≈</text></g>
-
-    <g transform="translate(32, 232)">
-      <g class="rip-1"><use href="#rippleRing"/></g>
-    </g>
-    <g class="glint-1"><text x="29" y="236" class="g sm ink-gold">✦</text></g>
-
-    <g transform="translate(30, 356)">
-      <g class="buoy-b"><use href="#carvedPad" transform="rotate(-14) scale(0.95)"/></g>
-    </g>
-    <g class="glint-2"><text x="22" y="392" class="g sm ink-rose">❁</text></g>
-
-    <g transform="translate(31, 502)">
-      <g class="buoy-a"><use href="#carvedLotus" transform="scale(0.92)"/></g>
-    </g>
-    <g transform="translate(32, 622)">
-      <g class="rip-2"><use href="#rippleRing" transform="scale(0.94)"/></g>
-    </g>
-    <g class="glint-2"><text x="29" y="626" class="g sm ink-rose">◎</text></g>
-
-    <g transform="translate(30, 742)">
-      <g class="buoy-b"><use href="#carvedPad" transform="rotate(18) scale(0.92)"/></g>
-    </g>
-    <g class="wavelet"><text x="21" y="782" class="g sm ink-sage">≈∼</text></g>
-
-    <g transform="translate(31, 876)">
-      <g class="buoy-a"><use href="#carvedLotus" transform="scale(0.94)"/></g>
-    </g>
-    <g transform="translate(32, 946)">
-      <g class="rip-3"><use href="#rippleRing" transform="scale(0.84)"/></g>
-    </g>
+  <svg x="14" y="0" width="48" height="1000" viewBox="0 0 48 1000" preserveAspectRatio="xMinYMid meet">
+      <defs>
+        <g id="carvedLotus">
+          <path d="M0,2 C-7,-1 -13,-6 -14,-11 C-9,-10 -4,-6 0,0 Z" fill="#ffffff" fill-opacity="0.80" stroke="#265f9c" stroke-width="0.85"/>
+          <path d="M0,2 C7,-1 13,-6 14,-11 C9,-10 4,-6 0,0 Z" fill="#ffffff" fill-opacity="0.80" stroke="#265f9c" stroke-width="0.85"/>
+          <path d="M0,1 C-6,-4 -9,-11 -7,-16 C-3,-13 -1,-7 0,0 Z" fill="#fde3ea" fill-opacity="0.90" stroke="#b53a5a" stroke-width="0.85"/>
+          <path d="M0,1 C6,-4 9,-11 7,-16 C3,-13 1,-7 0,0 Z" fill="#fde3ea" fill-opacity="0.90" stroke="#b53a5a" stroke-width="0.85"/>
+          <path d="M0,1 C-3.6,-5 -3.6,-13 0,-18 C3.6,-13 3.6,-5 0,1 Z" fill="#ffffff" fill-opacity="0.92" stroke="#265f9c" stroke-width="0.9"/>
+          <circle cx="0" cy="-2" r="1.8" fill="#c48224"/>
+          <path d="M-12,5.5 Q0,8.2 12,5.5" fill="none" stroke="#265f9c" stroke-width="0.75" stroke-opacity="0.52" stroke-linecap="round"/>
+        </g>
+        <g id="carvedPad">
+          <path d="M0,0 L10,-3.5 A11,7.2 0 1,1 7.5,-6.2 Z" fill="#d8ece4" fill-opacity="0.68" stroke="#1b6f58" stroke-width="0.85"/>
+          <path d="M0,0 L-8,1.5 M0,0 L-5,-4.5 M0,0 L-3,5.2" fill="none" stroke="#1b6f58" stroke-width="0.6" stroke-opacity="0.50" stroke-linecap="round"/>
+        </g>
+        <g id="rippleRing">
+          <ellipse cx="0" cy="0" rx="13" ry="4.8" fill="none" stroke="#265f9c" stroke-width="0.85"/>
+          <ellipse cx="0" cy="0" rx="7" ry="2.6" fill="none" stroke="#b53a5a" stroke-width="0.7" stroke-opacity="0.72"/>
+        </g>
+      </defs>
+      <style>
+        .g{font-family:'DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace;user-select:none}
+        .md{font-size:13px}.sm{font-size:11px}
+        .ia{fill:#1f5a96}.ir{fill:#b03a58}.isg{fill:#1b6f58}.ig{fill:#945b14}
+        .ba{transform-box:fill-box;transform-origin:center;animation:lA 9.5s ease-in-out infinite}
+        .bb{transform-box:fill-box;transform-origin:center;animation:lB 11.5s ease-in-out 2.5s infinite}
+        .r1{transform-box:fill-box;transform-origin:center;animation:rp 7.4s ease-out 0s infinite}
+        .r2{transform-box:fill-box;transform-origin:center;animation:rp 7.4s ease-out 2.5s infinite}
+        .r3{transform-box:fill-box;transform-origin:center;animation:rp 7.4s ease-out 5s infinite}
+        .gl{animation:wg 6.8s ease-in-out infinite}.wv{animation:ws 8.5s ease-in-out infinite}
+        @keyframes lA{0%,100%{transform:translate(0,0) rotate(-4.5deg);opacity:.72}50%{transform:translate(2px,-4px) rotate(4.5deg);opacity:.96}}
+        @keyframes lB{0%,100%{transform:translate(0,0) rotate(5deg);opacity:.66}50%{transform:translate(-2px,3.5px) rotate(-4deg);opacity:.92}}
+        @keyframes rp{0%{transform:scale(.55);opacity:0}18%{transform:scale(.82);opacity:.80}85%{transform:scale(1.38);opacity:.14}100%{transform:scale(1.48);opacity:0}}
+        @keyframes wg{0%,62%,100%{opacity:.24}78%{opacity:.96}}
+        @keyframes ws{0%,100%{transform:translateX(-2.5px);opacity:.36}50%{transform:translateX(2.5px);opacity:.82}}
+        @media(prefers-reduced-motion:reduce){.ba,.bb,.r1,.r2,.r3,.gl,.wv{animation:none;opacity:.62}}
+      </style>
+    <g transform="translate(25,110)"><g class="ba"><use href="#carvedLotus" transform="scale(0.92)"/></g></g>
+    <g class="wv"><text x="15" y="146" class="g sm ia">∼≈</text></g>
+    <g transform="translate(24,284)"><g class="bb"><use href="#carvedPad" transform="rotate(-12) scale(0.90)"/></g></g>
+    <g class="gl"><text x="18" y="320" class="g sm ir">❁</text></g>
+    <g transform="translate(25,492)"><g class="ba"><use href="#carvedLotus" transform="scale(0.88)"/></g></g>
+    <g class="wv"><text x="16" y="530" class="g sm isg">≈</text></g>
+    <g transform="translate(24,704)"><g class="bb"><use href="#carvedPad" transform="rotate(18) scale(0.88)"/></g></g>
+    <g transform="translate(25,876)"><g class="ba"><use href="#carvedLotus" transform="scale(0.90)"/></g></g>
+  </svg>
+  <svg x="938" y="0" width="52" height="1000" viewBox="0 0 52 1000" preserveAspectRatio="xMaxYMid meet">
+      <defs>
+        <g id="carvedLotus">
+          <path d="M0,2 C-7,-1 -13,-6 -14,-11 C-9,-10 -4,-6 0,0 Z" fill="#ffffff" fill-opacity="0.80" stroke="#265f9c" stroke-width="0.85"/>
+          <path d="M0,2 C7,-1 13,-6 14,-11 C9,-10 4,-6 0,0 Z" fill="#ffffff" fill-opacity="0.80" stroke="#265f9c" stroke-width="0.85"/>
+          <path d="M0,1 C-6,-4 -9,-11 -7,-16 C-3,-13 -1,-7 0,0 Z" fill="#fde3ea" fill-opacity="0.90" stroke="#b53a5a" stroke-width="0.85"/>
+          <path d="M0,1 C6,-4 9,-11 7,-16 C3,-13 1,-7 0,0 Z" fill="#fde3ea" fill-opacity="0.90" stroke="#b53a5a" stroke-width="0.85"/>
+          <path d="M0,1 C-3.6,-5 -3.6,-13 0,-18 C3.6,-13 3.6,-5 0,1 Z" fill="#ffffff" fill-opacity="0.92" stroke="#265f9c" stroke-width="0.9"/>
+          <circle cx="0" cy="-2" r="1.8" fill="#c48224"/>
+          <path d="M-12,5.5 Q0,8.2 12,5.5" fill="none" stroke="#265f9c" stroke-width="0.75" stroke-opacity="0.52" stroke-linecap="round"/>
+        </g>
+        <g id="carvedPad">
+          <path d="M0,0 L10,-3.5 A11,7.2 0 1,1 7.5,-6.2 Z" fill="#d8ece4" fill-opacity="0.68" stroke="#1b6f58" stroke-width="0.85"/>
+          <path d="M0,0 L-8,1.5 M0,0 L-5,-4.5 M0,0 L-3,5.2" fill="none" stroke="#1b6f58" stroke-width="0.6" stroke-opacity="0.50" stroke-linecap="round"/>
+        </g>
+        <g id="rippleRing">
+          <ellipse cx="0" cy="0" rx="13" ry="4.8" fill="none" stroke="#265f9c" stroke-width="0.85"/>
+          <ellipse cx="0" cy="0" rx="7" ry="2.6" fill="none" stroke="#b53a5a" stroke-width="0.7" stroke-opacity="0.72"/>
+        </g>
+      </defs>
+      <style>
+        .g{font-family:'DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace;user-select:none}
+        .md{font-size:13px}.sm{font-size:11px}
+        .ia{fill:#1f5a96}.ir{fill:#b03a58}.isg{fill:#1b6f58}.ig{fill:#945b14}
+        .ba{transform-box:fill-box;transform-origin:center;animation:lA 9.5s ease-in-out infinite}
+        .bb{transform-box:fill-box;transform-origin:center;animation:lB 11.5s ease-in-out 2.5s infinite}
+        .r1{transform-box:fill-box;transform-origin:center;animation:rp 7.4s ease-out 0s infinite}
+        .r2{transform-box:fill-box;transform-origin:center;animation:rp 7.4s ease-out 2.5s infinite}
+        .r3{transform-box:fill-box;transform-origin:center;animation:rp 7.4s ease-out 5s infinite}
+        .gl{animation:wg 6.8s ease-in-out infinite}.wv{animation:ws 8.5s ease-in-out infinite}
+        @keyframes lA{0%,100%{transform:translate(0,0) rotate(-4.5deg);opacity:.72}50%{transform:translate(2px,-4px) rotate(4.5deg);opacity:.96}}
+        @keyframes lB{0%,100%{transform:translate(0,0) rotate(5deg);opacity:.66}50%{transform:translate(-2px,3.5px) rotate(-4deg);opacity:.92}}
+        @keyframes rp{0%{transform:scale(.55);opacity:0}18%{transform:scale(.82);opacity:.80}85%{transform:scale(1.38);opacity:.14}100%{transform:scale(1.48);opacity:0}}
+        @keyframes wg{0%,62%,100%{opacity:.24}78%{opacity:.96}}
+        @keyframes ws{0%,100%{transform:translateX(-2.5px);opacity:.36}50%{transform:translateX(2.5px);opacity:.82}}
+        @media(prefers-reduced-motion:reduce){.ba,.bb,.r1,.r2,.r3,.gl,.wv{animation:none;opacity:.62}}
+      </style>
+    <g transform="translate(28,124)"><g class="r1"><use href="#rippleRing"/></g></g>
+    <g class="gl"><text x="25" y="128" class="g sm ig">✦</text><text x="18" y="162" class="g sm ia">≈</text></g>
+    <g class="wv"><text x="22" y="268" class="g md ir">❃</text><text x="34" y="294" class="g sm ia">∼</text></g>
+    <g transform="translate(28,386)"><g class="r2"><use href="#rippleRing" transform="scale(0.92)"/></g></g>
+    <g class="gl"><text x="25" y="390" class="g sm ir">◎</text><text x="16" y="426" class="g sm isg">∘</text></g>
+    <g class="wv"><text x="18" y="540" class="g sm ia">≈∼</text><text x="28" y="570" class="g md ig">❁</text></g>
+    <g transform="translate(28,684)"><g class="r3"><use href="#rippleRing" transform="scale(0.96)"/></g></g>
+    <g class="gl"><text x="25" y="688" class="g sm ig">✧</text></g>
+    <g class="wv"><text x="22" y="828" class="g md ia">❃</text><text x="34" y="856" class="g sm isg">≈</text></g>
+    <g transform="translate(28,938)"><g class="r1"><use href="#rippleRing" transform="scale(0.84)"/></g></g>
   </svg>
 </svg>

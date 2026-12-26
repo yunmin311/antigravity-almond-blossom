@@ -1,98 +1,76 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="none">
-  <!-- Flora Atelier Edition 01 (Almond Blossom): Zero-collision right-anchored botanical engravings -->
-  <svg x="942" y="0" width="58" height="1000" viewBox="0 0 58 1000" preserveAspectRatio="xMaxYMid meet">
-    <defs>
-      <g id="carvedBlossom">
-        <path d="M0,-2.2 C-4.2,-5 -4.8,-11 0,-12.6 C4.8,-11 4.2,-5 0,-2.2 Z" fill="#ffffff" fill-opacity="0.78" stroke="#0d6574" stroke-width="0.9"/>
-        <path d="M0,-2.2 C-4.2,-5 -4.8,-11 0,-12.6 C4.8,-11 4.2,-5 0,-2.2 Z" transform="rotate(72)" fill="#ffffff" fill-opacity="0.78" stroke="#0d6574" stroke-width="0.9"/>
-        <path d="M0,-2.2 C-4.2,-5 -4.8,-11 0,-12.6 C4.8,-11 4.2,-5 0,-2.2 Z" transform="rotate(144)" fill="#ffffff" fill-opacity="0.78" stroke="#0d6574" stroke-width="0.9"/>
-        <path d="M0,-2.2 C-4.2,-5 -4.8,-11 0,-12.6 C4.8,-11 4.2,-5 0,-2.2 Z" transform="rotate(216)" fill="#ffffff" fill-opacity="0.78" stroke="#0d6574" stroke-width="0.9"/>
-        <path d="M0,-2.2 C-4.2,-5 -4.8,-11 0,-12.6 C4.8,-11 4.2,-5 0,-2.2 Z" transform="rotate(288)" fill="#ffffff" fill-opacity="0.78" stroke="#0d6574" stroke-width="0.9"/>
-        <circle cx="0" cy="0" r="2.2" fill="#b46e14"/>
-      </g>
-      <g id="carvedBud">
-        <path d="M0,-1 C-3,-3.8 -3.4,-8.2 0,-9.5 C3.4,-8.2 3,-3.8 0,-1 Z" fill="#f7e4e6" fill-opacity="0.86" stroke="#187886" stroke-width="0.8"/>
-        <path d="M0,-1 C-2.6,-3.2 -3,-6.8 0,-8 C3,-6.8 2.6,-3.2 0,-1 Z" transform="rotate(42)" fill="#ffffff" fill-opacity="0.78" stroke="#187886" stroke-width="0.75"/>
-        <path d="M0,-1 C-2.6,-3.2 -3,-6.8 0,-8 C3,-6.8 2.6,-3.2 0,-1 Z" transform="rotate(-42)" fill="#ffffff" fill-opacity="0.78" stroke="#187886" stroke-width="0.75"/>
-        <circle cx="0" cy="0" r="1.4" fill="#b46e14"/>
-      </g>
-      <g id="sprigRight">
-        <path d="M0,0 C-8,14 -4,30 -12,46" fill="none" stroke="#1b7988" stroke-width="0.95" stroke-linecap="round" stroke-opacity="0.58"/>
-        <path d="M-5,18 C-11,15 -15,12 -18,9" fill="none" stroke="#1b7988" stroke-width="0.8" stroke-linecap="round" stroke-opacity="0.50"/>
-      </g>
-    </defs>
-
-    <style>
-      .g { font-family: 'DejaVu Sans Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; user-select: none; }
-      .lg { font-size: 15px; } .md { font-size: 13px; } .sm { font-size: 11px; }
-      .ink-1 { fill: #0a5d6c; } .ink-2 { fill: #1a7c8b; } .ink-3 { fill: #9c5b0e; }
-      .ink-etch { fill: #ffffff; opacity: 0.78; }
-      .w1 { animation: driftA 13s ease-in-out 0.0s infinite; }
-      .w2 { animation: driftB 13s ease-in-out 2.2s infinite; }
-      .w3 { animation: driftA 13s ease-in-out 4.4s infinite; }
-      .w4 { animation: driftB 13s ease-in-out 6.6s infinite; }
-      .w5 { animation: driftA 13s ease-in-out 8.8s infinite; }
-      .w6 { animation: driftB 13s ease-in-out 11.0s infinite; }
-      @keyframes driftA {
-        0%, 100% { transform: translate(0px, 0px); opacity: 0.34; }
-        45%      { transform: translate(-2.5px, 7px); opacity: 0.92; }
-        78%      { transform: translate(1px, 3px); opacity: 0.50; }
-      }
-      @keyframes driftB {
-        0%, 100% { transform: translate(0px, 0px); opacity: 0.30; }
-        50%      { transform: translate(2.5px, -6px); opacity: 0.88; }
-        82%      { transform: translate(-1px, -2px); opacity: 0.46; }
-      }
-      @media (prefers-reduced-motion: reduce) {
-        .w1, .w2, .w3, .w4, .w5, .w6 { animation: none; opacity: 0.62; }
-      }
-    </style>
-
-    <!-- Top-right botanical corner scroll only (zero left-sidebar collision) -->
-    <g opacity="0.72">
-      <path d="M50,52 C50,24 42,16 16,16" fill="none" stroke="#187886" stroke-width="1" stroke-linecap="round"/>
-      <use href="#carvedBud" transform="translate(40,26) rotate(-42) scale(0.85)"/>
-    </g>
-
-    <g class="w1">
-      <use href="#sprigRight" transform="translate(44,108)"/>
-      <use href="#carvedBlossom" transform="translate(32,124) rotate(14) scale(0.95)"/>
-      <text x="38" y="166" class="g sm ink-3">✦</text>
-      <text x="20" y="186" class="g sm ink-2">∘</text>
-    </g>
-
-    <g class="w2">
-      <text x="26" y="272" class="g lg ink-1">❀</text>
-      <text x="40" y="298" class="g sm ink-3">✧</text>
-      <text x="21" y="322" class="g sm ink-2">·</text>
-      <use href="#carvedBud" transform="translate(35,352) rotate(-20) scale(0.92)"/>
-    </g>
-
-    <g class="w3">
-      <text x="34" y="442" class="g md ink-3">✿</text>
-      <use href="#sprigRight" transform="translate(42,462)"/>
-      <use href="#carvedBlossom" transform="translate(30,486) rotate(-20) scale(0.90)"/>
-      <text x="38" y="528" class="g sm ink-1">◦</text>
-      <text x="22" y="548" class="g sm ink-2">✧</text>
-    </g>
-
-    <g class="w4">
-      <text x="25" y="632" class="g md ink-2">✾</text>
-      <text x="40" y="658" class="g sm ink-3">∘</text>
-      <text x="24" y="688" class="g lg ink-1">✿</text>
-      <text x="37" y="716" class="g sm ink-2">·</text>
-    </g>
-
-    <g class="w5">
-      <use href="#carvedBlossom" transform="translate(33,802) rotate(16) scale(0.92)"/>
-      <text x="20" y="838" class="g sm ink-3">✧</text>
-      <text x="36" y="864" class="g md ink-1">❀</text>
-      <text x="24" y="892" class="g sm ink-2">∘</text>
-    </g>
-
-    <g class="w6">
-      <use href="#carvedBud" transform="translate(34,942) rotate(24) scale(0.88)"/>
-      <text x="20" y="968" class="g sm ink-3">✦</text>
-    </g>
+  <svg x="14" y="0" width="48" height="1000" viewBox="0 0 48 1000" preserveAspectRatio="xMinYMid meet">
+      <defs>
+        <g id="carvedBlossom">
+          <path d="M0,-2.2 C-4.2,-5 -4.8,-11 0,-12.6 C4.8,-11 4.2,-5 0,-2.2 Z" fill="#ffffff" fill-opacity="0.78" stroke="#0d6574" stroke-width="0.9"/>
+          <path d="M0,-2.2 C-4.2,-5 -4.8,-11 0,-12.6 C4.8,-11 4.2,-5 0,-2.2 Z" transform="rotate(72)" fill="#ffffff" fill-opacity="0.78" stroke="#0d6574" stroke-width="0.9"/>
+          <path d="M0,-2.2 C-4.2,-5 -4.8,-11 0,-12.6 C4.8,-11 4.2,-5 0,-2.2 Z" transform="rotate(144)" fill="#ffffff" fill-opacity="0.78" stroke="#0d6574" stroke-width="0.9"/>
+          <path d="M0,-2.2 C-4.2,-5 -4.8,-11 0,-12.6 C4.8,-11 4.2,-5 0,-2.2 Z" transform="rotate(216)" fill="#ffffff" fill-opacity="0.78" stroke="#0d6574" stroke-width="0.9"/>
+          <path d="M0,-2.2 C-4.2,-5 -4.8,-11 0,-12.6 C4.8,-11 4.2,-5 0,-2.2 Z" transform="rotate(288)" fill="#ffffff" fill-opacity="0.78" stroke="#0d6574" stroke-width="0.9"/>
+          <circle cx="0" cy="0" r="2.2" fill="#b46e14"/>
+        </g>
+        <g id="carvedBud">
+          <path d="M0,-1 C-3,-3.8 -3.4,-8.2 0,-9.5 C3.4,-8.2 3,-3.8 0,-1 Z" fill="#f7e4e6" fill-opacity="0.86" stroke="#187886" stroke-width="0.8"/>
+          <path d="M0,-1 C-2.6,-3.2 -3,-6.8 0,-8 C3,-6.8 2.6,-3.2 0,-1 Z" transform="rotate(42)" fill="#ffffff" fill-opacity="0.78" stroke="#187886" stroke-width="0.75"/>
+          <path d="M0,-1 C-2.6,-3.2 -3,-6.8 0,-8 C3,-6.8 2.6,-3.2 0,-1 Z" transform="rotate(-42)" fill="#ffffff" fill-opacity="0.78" stroke="#187886" stroke-width="0.75"/>
+          <circle cx="0" cy="0" r="1.4" fill="#b46e14"/>
+        </g>
+        <g id="sprigL"><path d="M0,0 C7,14 4,30 11,44" fill="none" stroke="#1b7988" stroke-width="0.95" stroke-linecap="round" stroke-opacity="0.56"/></g>
+        <g id="sprigR"><path d="M0,0 C-7,14 -4,30 -11,44" fill="none" stroke="#1b7988" stroke-width="0.95" stroke-linecap="round" stroke-opacity="0.56"/></g>
+      </defs>
+      <style>
+        .g{font-family:'DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace;user-select:none}
+        .lg{font-size:15px}.md{font-size:13px}.sm{font-size:11px}
+        .i1{fill:#0a5d6c}.i2{fill:#1a7c8b}.i3{fill:#9c5b0e}.et{fill:#ffffff;opacity:0.75}
+        .w1{animation:dA 13s ease-in-out 0s infinite}.w2{animation:dB 13s ease-in-out 2.2s infinite}
+        .w3{animation:dA 13s ease-in-out 4.4s infinite}.w4{animation:dB 13s ease-in-out 6.6s infinite}
+        .w5{animation:dA 13s ease-in-out 8.8s infinite}.w6{animation:dB 13s ease-in-out 11s infinite}
+        @keyframes dA{0%,100%{transform:translate(0,0);opacity:.34}45%{transform:translate(2px,7px);opacity:.92}78%{transform:translate(-1px,3px);opacity:.50}}
+        @keyframes dB{0%,100%{transform:translate(0,0);opacity:.30}50%{transform:translate(-2px,-6px);opacity:.88}82%{transform:translate(1px,-2px);opacity:.46}}
+        @media(prefers-reduced-motion:reduce){.w1,.w2,.w3,.w4,.w5,.w6{animation:none;opacity:.62}}
+      </style>
+    <g class="w1"><use href="#sprigL" transform="translate(14,96)"/><use href="#carvedBlossom" transform="translate(24,110) rotate(-12) scale(0.88)"/><text x="14" y="152" class="g sm i3">✧</text></g>
+    <g class="w2"><text x="19" y="258" class="g lg et">✿</text><text x="18" y="257" class="g lg i1">✿</text><text x="29" y="294" class="g sm i3">✦</text><use href="#carvedBud" transform="translate(22,324) rotate(18) scale(0.86)"/></g>
+    <g class="w3"><text x="14" y="428" class="g md i2">❀</text><use href="#carvedBlossom" transform="translate(25,468) rotate(20) scale(0.84)"/><text x="16" y="510" class="g sm i1">◦</text></g>
+    <g class="w4"><text x="22" y="612" class="g md i3">✾</text><text x="26" y="662" class="g lg i1">✿</text><text x="16" y="690" class="g sm i3">·</text></g>
+    <g class="w5"><use href="#carvedBlossom" transform="translate(23,784) rotate(-18) scale(0.88)"/><text x="27" y="836" class="g md i1">❀</text></g>
+    <g class="w6"><use href="#carvedBud" transform="translate(24,924) rotate(-24) scale(0.84)"/><text x="15" y="958" class="g sm i3">✦</text></g>
+  </svg>
+  <svg x="938" y="0" width="52" height="1000" viewBox="0 0 52 1000" preserveAspectRatio="xMaxYMid meet">
+      <defs>
+        <g id="carvedBlossom">
+          <path d="M0,-2.2 C-4.2,-5 -4.8,-11 0,-12.6 C4.8,-11 4.2,-5 0,-2.2 Z" fill="#ffffff" fill-opacity="0.78" stroke="#0d6574" stroke-width="0.9"/>
+          <path d="M0,-2.2 C-4.2,-5 -4.8,-11 0,-12.6 C4.8,-11 4.2,-5 0,-2.2 Z" transform="rotate(72)" fill="#ffffff" fill-opacity="0.78" stroke="#0d6574" stroke-width="0.9"/>
+          <path d="M0,-2.2 C-4.2,-5 -4.8,-11 0,-12.6 C4.8,-11 4.2,-5 0,-2.2 Z" transform="rotate(144)" fill="#ffffff" fill-opacity="0.78" stroke="#0d6574" stroke-width="0.9"/>
+          <path d="M0,-2.2 C-4.2,-5 -4.8,-11 0,-12.6 C4.8,-11 4.2,-5 0,-2.2 Z" transform="rotate(216)" fill="#ffffff" fill-opacity="0.78" stroke="#0d6574" stroke-width="0.9"/>
+          <path d="M0,-2.2 C-4.2,-5 -4.8,-11 0,-12.6 C4.8,-11 4.2,-5 0,-2.2 Z" transform="rotate(288)" fill="#ffffff" fill-opacity="0.78" stroke="#0d6574" stroke-width="0.9"/>
+          <circle cx="0" cy="0" r="2.2" fill="#b46e14"/>
+        </g>
+        <g id="carvedBud">
+          <path d="M0,-1 C-3,-3.8 -3.4,-8.2 0,-9.5 C3.4,-8.2 3,-3.8 0,-1 Z" fill="#f7e4e6" fill-opacity="0.86" stroke="#187886" stroke-width="0.8"/>
+          <path d="M0,-1 C-2.6,-3.2 -3,-6.8 0,-8 C3,-6.8 2.6,-3.2 0,-1 Z" transform="rotate(42)" fill="#ffffff" fill-opacity="0.78" stroke="#187886" stroke-width="0.75"/>
+          <path d="M0,-1 C-2.6,-3.2 -3,-6.8 0,-8 C3,-6.8 2.6,-3.2 0,-1 Z" transform="rotate(-42)" fill="#ffffff" fill-opacity="0.78" stroke="#187886" stroke-width="0.75"/>
+          <circle cx="0" cy="0" r="1.4" fill="#b46e14"/>
+        </g>
+        <g id="sprigL"><path d="M0,0 C7,14 4,30 11,44" fill="none" stroke="#1b7988" stroke-width="0.95" stroke-linecap="round" stroke-opacity="0.56"/></g>
+        <g id="sprigR"><path d="M0,0 C-7,14 -4,30 -11,44" fill="none" stroke="#1b7988" stroke-width="0.95" stroke-linecap="round" stroke-opacity="0.56"/></g>
+      </defs>
+      <style>
+        .g{font-family:'DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace;user-select:none}
+        .lg{font-size:15px}.md{font-size:13px}.sm{font-size:11px}
+        .i1{fill:#0a5d6c}.i2{fill:#1a7c8b}.i3{fill:#9c5b0e}.et{fill:#ffffff;opacity:0.75}
+        .w1{animation:dA 13s ease-in-out 0s infinite}.w2{animation:dB 13s ease-in-out 2.2s infinite}
+        .w3{animation:dA 13s ease-in-out 4.4s infinite}.w4{animation:dB 13s ease-in-out 6.6s infinite}
+        .w5{animation:dA 13s ease-in-out 8.8s infinite}.w6{animation:dB 13s ease-in-out 11s infinite}
+        @keyframes dA{0%,100%{transform:translate(0,0);opacity:.34}45%{transform:translate(2px,7px);opacity:.92}78%{transform:translate(-1px,3px);opacity:.50}}
+        @keyframes dB{0%,100%{transform:translate(0,0);opacity:.30}50%{transform:translate(-2px,-6px);opacity:.88}82%{transform:translate(1px,-2px);opacity:.46}}
+        @media(prefers-reduced-motion:reduce){.w1,.w2,.w3,.w4,.w5,.w6{animation:none;opacity:.62}}
+      </style>
+    <g class="w2"><use href="#sprigR" transform="translate(38,108)"/><use href="#carvedBlossom" transform="translate(28,124) rotate(14) scale(0.92)"/><text x="34" y="166" class="g sm i3">✦</text><text x="18" y="186" class="g sm i2">∘</text></g>
+    <g class="w3"><text x="23" y="272" class="g lg et">❀</text><text x="22" y="271" class="g lg i1">❀</text><text x="36" y="298" class="g sm i3">✧</text><use href="#carvedBud" transform="translate(30,348) rotate(-20) scale(0.90)"/></g>
+    <g class="w4"><text x="30" y="442" class="g md i3">✿</text><use href="#sprigR" transform="translate(38,462)"/><use href="#carvedBlossom" transform="translate(27,486) rotate(-20) scale(0.88)"/><text x="34" y="528" class="g sm i1">◦</text></g>
+    <g class="w5"><text x="22" y="632" class="g md i2">✾</text><text x="21" y="684" class="g lg i1">✿</text><text x="34" y="714" class="g sm i2">·</text></g>
+    <g class="w6"><use href="#carvedBlossom" transform="translate(29,802) rotate(16) scale(0.90)"/><text x="18" y="838" class="g sm i3">✧</text><text x="32" y="864" class="g md i1">❀</text></g>
+    <g class="w1"><use href="#carvedBud" transform="translate(30,942) rotate(24) scale(0.88)"/><text x="18" y="968" class="g sm i3">✦</text></g>
   </svg>
 </svg>

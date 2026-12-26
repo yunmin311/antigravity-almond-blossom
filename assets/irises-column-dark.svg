@@ -1,189 +1,126 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="none">
-  <!-- Flora Atelier Edition 03 (Irises): Zero-clip, zero-left-collision sculptural glass petals & dew bokeh -->
-  <svg x="942" y="0" width="58" height="1000" viewBox="0 0 58 1000" preserveAspectRatio="xMaxYMid meet">
-    <defs>
-      <!-- Translucent glass-lens petal gradients (inspired by Flora Atelier logo, zero heavy outline) -->
-      <linearGradient id="glassCobalt" x1="0.15" y1="0" x2="0.85" y2="1">
-        <stop offset="0%" stop-color="#b2c6ff" stop-opacity="0.92"/>
-        <stop offset="60%" stop-color="#5d7af2" stop-opacity="0.62"/>
-        <stop offset="100%" stop-color="#2c41a8" stop-opacity="0.24"/>
-      </linearGradient>
-      <linearGradient id="glassViolet" x1="0.2" y1="0" x2="0.8" y2="1">
-        <stop offset="0%" stop-color="#d0c2ff" stop-opacity="0.88"/>
-        <stop offset="100%" stop-color="#5b52c9" stop-opacity="0.32"/>
-      </linearGradient>
-      <linearGradient id="glassWhite" x1="0.15" y1="0" x2="0.85" y2="1">
-        <stop offset="0%" stop-color="#f8fbff" stop-opacity="0.95"/>
-        <stop offset="100%" stop-color="#a6bce4" stop-opacity="0.36"/>
-      </linearGradient>
-      <linearGradient id="glassJade" x1="0.5" y1="0" x2="0.5" y2="1">
-        <stop offset="0%" stop-color="#6ae0bc" stop-opacity="0.72"/>
-        <stop offset="100%" stop-color="#1e756c" stop-opacity="0.18"/>
-      </linearGradient>
-      <linearGradient id="glassGold" x1="0.2" y1="0" x2="0.8" y2="1">
-        <stop offset="0%" stop-color="#ffe69e" stop-opacity="0.92"/>
-        <stop offset="100%" stop-color="#e49628" stop-opacity="0.38"/>
-      </linearGradient>
-
-      <radialGradient id="beardGlow" cx="50%" cy="48%" r="52%">
-        <stop offset="0%" stop-color="#ffe69e" stop-opacity="0.98"/>
-        <stop offset="55%" stop-color="#e49628" stop-opacity="0.68"/>
-        <stop offset="100%" stop-color="#e49628" stop-opacity="0"/>
-      </radialGradient>
-
-      <!-- Self-contained luminous dewdrop bokeh spheres -->
-      <radialGradient id="dewGold" cx="35%" cy="32%" r="65%">
-        <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
-        <stop offset="36%" stop-color="#ffe69e" stop-opacity="0.76"/>
-        <stop offset="76%" stop-color="#e49628" stop-opacity="0.20"/>
-        <stop offset="100%" stop-color="#e49628" stop-opacity="0"/>
-      </radialGradient>
-      <radialGradient id="dewCobalt" cx="35%" cy="32%" r="65%">
-        <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
-        <stop offset="38%" stop-color="#b2c6ff" stop-opacity="0.68"/>
-        <stop offset="78%" stop-color="#5d7af2" stop-opacity="0.18"/>
-        <stop offset="100%" stop-color="#5d7af2" stop-opacity="0"/>
-      </radialGradient>
-      <radialGradient id="dewJade" cx="35%" cy="32%" r="65%">
-        <stop offset="0%" stop-color="#ffffff" stop-opacity="0.90"/>
-        <stop offset="40%" stop-color="#6ae0bc" stop-opacity="0.64"/>
-        <stop offset="100%" stop-color="#1e756c" stop-opacity="0"/>
-      </radialGradient>
-
-      <!-- Sculptural Overlapping Glass-Lens Iris Rosette (compact 38px wide, zero clipping) -->
-      <g id="lensIrisCobalt">
-        <!-- Back translucent sword-leaf blade -->
-        <path d="M-2,24 C-6,8 -5,-12 0,-28 C4,-12 5,8 1,24 Z" fill="url(#glassJade)" opacity="0.62"/>
-        <!-- Layered translucent cobalt & violet iris petals -->
-        <g class="petal-fan-a">
-          <path d="M0,1 C-14,-4 -19,-18 -9,-24 C-1,-20 2,-10 0,1 Z" fill="url(#glassViolet)" stroke="#e8f0ff" stroke-width="0.55" stroke-opacity="0.42"/>
-          <path d="M0,1 C14,-4 19,-18 9,-24 C1,-20 -2,-10 0,1 Z" fill="url(#glassCobalt)" stroke="#e8f0ff" stroke-width="0.55" stroke-opacity="0.42"/>
-          <path d="M0,0 C-8,-10 -7,-22 0,-27 C7,-22 8,-10 0,0 Z" fill="url(#glassCobalt)" stroke="#e8f0ff" stroke-width="0.6" stroke-opacity="0.42"/>
+  <svg x="14" y="0" width="48" height="1000" viewBox="0 0 48 1000" preserveAspectRatio="xMinYMid meet">
+      <defs>
+        <!-- True Bearded Iris (Fleur-de-lis): 3 arched upright standards + 3 ruffled drooping falls + golden beard -->
+        <g id="irisCobalt">
+          <!-- Slender viridian calyx stem -->
+          <path d="M0,12 L0,24 M0,18 C-6,13 -9,6 -8,-1 M0,19 C6,14 9,7 8,0" fill="none" stroke="#74e4c2" stroke-width="0.9" stroke-linecap="round" stroke-opacity="0.72"/>
+          <!-- Upright central standard dome + flanking arched standards -->
+          <path d="M0,1 C-7,-4 -12,-14 -6,-19 C-2,-17 0,-10 0,1 Z" fill="#8aa8ff" fill-opacity="0.34" stroke="#bcd0ff" stroke-width="0.85"/>
+          <path d="M0,1 C7,-4 12,-14 6,-19 C2,-17 0,-10 0,1 Z" fill="#8aa8ff" fill-opacity="0.34" stroke="#bcd0ff" stroke-width="0.85"/>
+          <path d="M0,0 C-5,-9 -5,-19 0,-23 C5,-19 5,-9 0,0 Z" fill="#8aa8ff" fill-opacity="0.34" stroke="#bcd0ff" stroke-width="0.9"/>
+          <!-- Wide drooping velvet fall petals -->
+          <path d="M-1,2 C-11,1 -16,8 -11,15 C-6,15 -2,9 -1,2 Z" fill="#5674eb" fill-opacity="0.36" stroke="#9eb8ff" stroke-width="0.85"/>
+          <path d="M1,2 C11,1 16,8 11,15 C6,15 2,9 1,2 Z" fill="#5674eb" fill-opacity="0.36" stroke="#9eb8ff" stroke-width="0.85"/>
+          <path d="M0,3 C-6,8 -6,17 0,20 C6,17 6,8 0,3 Z" fill="#5674eb" fill-opacity="0.36" stroke="#9eb8ff" stroke-width="0.9"/>
+          <!-- Golden bearded iris throat -->
+          <path d="M0,2 L0,10" stroke="#ffd46e" stroke-width="2.1" stroke-linecap="round"/>
+          <circle cx="0" cy="2" r="1.7" fill="#ffd46e"/>
         </g>
-        <g class="petal-fan-b">
-          <path d="M-1,2 C-15,3 -20,14 -13,22 C-6,20 -1,12 -1,2 Z" fill="url(#glassCobalt)" stroke="#e8f0ff" stroke-width="0.5" stroke-opacity="0.42"/>
-          <path d="M1,2 C15,3 20,14 13,22 C6,20 1,12 1,2 Z" fill="url(#glassViolet)" stroke="#e8f0ff" stroke-width="0.5" stroke-opacity="0.42"/>
-          <path d="M0,3 C-9,9 -8,21 0,26 C8,21 9,9 0,3 Z" fill="url(#glassCobalt)" stroke="#e8f0ff" stroke-width="0.55" stroke-opacity="0.42"/>
+
+        <!-- Singular White Iris (homage to Van Gogh's lone white iris) -->
+        <g id="irisWhite">
+          <path d="M0,11 L0,22" fill="none" stroke="#74e4c2" stroke-width="0.85" stroke-linecap="round" stroke-opacity="0.7"/>
+          <path d="M0,1 C-6,-4 -11,-13 -5,-17 C-1,-15 0,-9 0,1 Z" fill="#f2f7ff" fill-opacity="0.38" stroke="#ffffff" stroke-width="0.85"/>
+          <path d="M0,1 C6,-4 11,-13 5,-17 C1,-15 0,-9 0,1 Z" fill="#f2f7ff" fill-opacity="0.38" stroke="#ffffff" stroke-width="0.85"/>
+          <path d="M0,0 C-4.5,-8 -4.5,-17 0,-21 C4.5,-17 4.5,-8 0,0 Z" fill="#f2f7ff" fill-opacity="0.38" stroke="#ffffff" stroke-width="0.9"/>
+          <path d="M-1,2 C-10,1 -14,7 -10,14 C-5,14 -2,8 -1,2 Z" fill="#f2f7ff" fill-opacity="0.38" stroke="#ffffff" stroke-width="0.85"/>
+          <path d="M1,2 C10,1 14,7 10,14 C5,14 2,8 1,2 Z" fill="#f2f7ff" fill-opacity="0.38" stroke="#ffffff" stroke-width="0.85"/>
+          <path d="M0,3 C-5,7 -5,15 0,18 C5,15 5,7 0,3 Z" fill="#f2f7ff" fill-opacity="0.38" stroke="#ffffff" stroke-width="0.9"/>
+          <path d="M0,2 L0,9" stroke="#ffd46e" stroke-width="2.0" stroke-linecap="round"/>
         </g>
-        <ellipse cx="0" cy="2.5" rx="6" ry="6.5" fill="url(#beardGlow)"/>
-      </g>
 
-      <!-- Sculptural Singular White Iris Glass-Lens Rosette (Getty focal homage) -->
-      <g id="lensIrisWhite">
-        <path d="M2,22 C-3,6 -4,-12 1,-26 C5,-11 6,7 2,22 Z" fill="url(#glassJade)" opacity="0.54"/>
-        <g class="petal-fan-a">
-          <path d="M0,1 C-13,-4 -17,-16 -8,-22 C-1,-18 2,-9 0,1 Z" fill="url(#glassWhite)" stroke="#e8f0ff" stroke-width="0.55" stroke-opacity="0.42"/>
-          <path d="M0,1 C13,-4 17,-16 8,-22 C1,-18 -2,-9 0,1 Z" fill="url(#glassWhite)" stroke="#e8f0ff" stroke-width="0.55" stroke-opacity="0.42"/>
-          <path d="M0,0 C-7,-9 -6,-20 0,-25 C6,-20 7,-9 0,0 Z" fill="url(#glassWhite)" stroke="#e8f0ff" stroke-width="0.6" stroke-opacity="0.42"/>
+        <!-- Arching Viridian Sword-Leaf Pair -->
+        <g id="swordLeaves">
+          <path d="M0,14 C-4,3 -5,-9 -1,-18 C2,-9 3,3 1,14 Z" fill="#48c8a2" fill-opacity="0.22" stroke="#74e4c2" stroke-width="0.8"/>
+          <path d="M1,14 C6,5 9,-4 8,-13 C4,-5 2,4 0,14 Z" fill="#48c8a2" fill-opacity="0.22" stroke="#74e4c2" stroke-width="0.75"/>
         </g>
-        <g class="petal-fan-b">
-          <path d="M-1,2 C-14,3 -18,13 -12,20 C-5,18 -1,11 -1,2 Z" fill="url(#glassWhite)" stroke="#e8f0ff" stroke-width="0.5" stroke-opacity="0.42"/>
-          <path d="M1,2 C14,3 18,13 12,20 C5,18 1,11 1,2 Z" fill="url(#glassWhite)" stroke="#e8f0ff" stroke-width="0.5" stroke-opacity="0.42"/>
-          <path d="M0,3 C-8,8 -7,19 0,24 C7,19 8,8 0,3 Z" fill="url(#glassWhite)" stroke="#e8f0ff" stroke-width="0.55" stroke-opacity="0.42"/>
+      </defs>
+      <style>
+        .g{font-family:'DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace;user-select:none;font-weight:600}
+        .lg{font-size:15px}.md{font-size:13px}.sm{font-size:11.5px}
+        .ic{fill:#a4c0ff}.iw{fill:#f2f7ff}.ij{fill:#70e0bc}.ig{fill:#ffd678}.et{fill:#0c1224;opacity:0.82}
+        .sw1{transform-box:fill-box;transform-origin:50% 90%;animation:irisSwayA 11s ease-in-out 0s infinite}
+        .sw2{transform-box:fill-box;transform-origin:50% 90%;animation:irisSwayB 13s ease-in-out 2.6s infinite}
+        .sw3{transform-box:fill-box;transform-origin:50% 90%;animation:irisSwayA 12s ease-in-out 5.4s infinite}
+        .tw1{animation:twk 8.5s ease-in-out 0s infinite}.tw2{animation:twk 9.5s ease-in-out 2.8s infinite}.tw3{animation:twk 9s ease-in-out 5.6s infinite}
+        @keyframes irisSwayA{0%,100%{transform:rotate(-3.5deg) translateY(0);opacity:.66}50%{transform:rotate(4deg) translateY(-3px);opacity:.98}}
+        @keyframes irisSwayB{0%,100%{transform:rotate(3.5deg) translateY(1px);opacity:.62}50%{transform:rotate(-4deg) translateY(-3px);opacity:.96}}
+        @keyframes twk{0%,100%{transform:translateY(3px);opacity:.30}50%{transform:translateY(-4px);opacity:.98}}
+        @media(prefers-reduced-motion:reduce){.sw1,.sw2,.sw3,.tw1,.tw2,.tw3{animation:none;opacity:.72}}
+      </style>
+    <g transform="translate(24,84)"><g class="sw1"><use href="#irisCobalt" transform="scale(0.90)"/></g></g>
+    <g class="tw1"><text x="15" y="138" class="g sm et">✦</text><text x="14" y="137" class="g sm ig">✦</text><text x="30" y="160" class="g sm ij">∘</text><text x="19" y="186" class="g md ic">✿</text></g>
+    <g transform="translate(24,256)"><g class="sw2"><use href="#swordLeaves" transform="scale(0.95)"/></g></g>
+    <g class="tw2"><text x="27" y="306" class="g lg et">❀</text><text x="26" y="305" class="g lg iw">❀</text><text x="14" y="332" class="g sm ig">✧</text></g>
+    <g transform="translate(24,412)"><g class="sw3"><use href="#irisWhite" transform="scale(0.94)"/></g></g>
+    <g class="tw3"><text x="16" y="468" class="g md ij">✾</text><text x="31" y="496" class="g sm ic">∘</text><text x="18" y="524" class="g sm ig">✦</text></g>
+    <g transform="translate(24,604)"><g class="sw1"><use href="#irisCobalt" transform="scale(0.88)"/></g></g>
+    <g class="tw1"><text x="29" y="662" class="g md et">❁</text><text x="28" y="661" class="g md ic">❁</text><text x="14" y="690" class="g sm ij">✧</text></g>
+    <g transform="translate(24,774)"><g class="sw2"><use href="#swordLeaves" transform="scale(0.92)"/></g></g>
+    <g class="tw2"><text x="17" y="832" class="g lg ic">✿</text><text x="31" y="860" class="g sm ig">✦</text></g>
+    <g transform="translate(24,926)"><g class="sw3"><use href="#irisWhite" transform="scale(0.86)"/></g></g>
+  </svg>
+  <svg x="938" y="0" width="52" height="1000" viewBox="0 0 52 1000" preserveAspectRatio="xMaxYMid meet">
+      <defs>
+        <!-- True Bearded Iris (Fleur-de-lis): 3 arched upright standards + 3 ruffled drooping falls + golden beard -->
+        <g id="irisCobalt">
+          <!-- Slender viridian calyx stem -->
+          <path d="M0,12 L0,24 M0,18 C-6,13 -9,6 -8,-1 M0,19 C6,14 9,7 8,0" fill="none" stroke="#74e4c2" stroke-width="0.9" stroke-linecap="round" stroke-opacity="0.72"/>
+          <!-- Upright central standard dome + flanking arched standards -->
+          <path d="M0,1 C-7,-4 -12,-14 -6,-19 C-2,-17 0,-10 0,1 Z" fill="#8aa8ff" fill-opacity="0.34" stroke="#bcd0ff" stroke-width="0.85"/>
+          <path d="M0,1 C7,-4 12,-14 6,-19 C2,-17 0,-10 0,1 Z" fill="#8aa8ff" fill-opacity="0.34" stroke="#bcd0ff" stroke-width="0.85"/>
+          <path d="M0,0 C-5,-9 -5,-19 0,-23 C5,-19 5,-9 0,0 Z" fill="#8aa8ff" fill-opacity="0.34" stroke="#bcd0ff" stroke-width="0.9"/>
+          <!-- Wide drooping velvet fall petals -->
+          <path d="M-1,2 C-11,1 -16,8 -11,15 C-6,15 -2,9 -1,2 Z" fill="#5674eb" fill-opacity="0.36" stroke="#9eb8ff" stroke-width="0.85"/>
+          <path d="M1,2 C11,1 16,8 11,15 C6,15 2,9 1,2 Z" fill="#5674eb" fill-opacity="0.36" stroke="#9eb8ff" stroke-width="0.85"/>
+          <path d="M0,3 C-6,8 -6,17 0,20 C6,17 6,8 0,3 Z" fill="#5674eb" fill-opacity="0.36" stroke="#9eb8ff" stroke-width="0.9"/>
+          <!-- Golden bearded iris throat -->
+          <path d="M0,2 L0,10" stroke="#ffd46e" stroke-width="2.1" stroke-linecap="round"/>
+          <circle cx="0" cy="2" r="1.7" fill="#ffd46e"/>
         </g>
-        <ellipse cx="0" cy="2" rx="5.5" ry="6" fill="url(#beardGlow)"/>
-      </g>
 
-      <!-- Organic curved single silk iris petal (S-curve silhouette with delicate inner highlight vein) -->
-      <g id="silkPetal">
-        <path d="M0,-15 C8,-11 12,-1 7,10 C3,16 -4,14 -7,7 C-10,-1 -6,-11 0,-15 Z" stroke="#e8f0ff" stroke-width="0.5" stroke-opacity="0.42"/>
-        <path d="M0,-12 C2,-4 1,4 -1,11" fill="none" stroke="#e8f0ff" stroke-width="0.45" stroke-opacity="0.42" stroke-linecap="round"/>
-      </g>
-    </defs>
+        <!-- Singular White Iris (homage to Van Gogh's lone white iris) -->
+        <g id="irisWhite">
+          <path d="M0,11 L0,22" fill="none" stroke="#74e4c2" stroke-width="0.85" stroke-linecap="round" stroke-opacity="0.7"/>
+          <path d="M0,1 C-6,-4 -11,-13 -5,-17 C-1,-15 0,-9 0,1 Z" fill="#f2f7ff" fill-opacity="0.38" stroke="#ffffff" stroke-width="0.85"/>
+          <path d="M0,1 C6,-4 11,-13 5,-17 C1,-15 0,-9 0,1 Z" fill="#f2f7ff" fill-opacity="0.38" stroke="#ffffff" stroke-width="0.85"/>
+          <path d="M0,0 C-4.5,-8 -4.5,-17 0,-21 C4.5,-17 4.5,-8 0,0 Z" fill="#f2f7ff" fill-opacity="0.38" stroke="#ffffff" stroke-width="0.9"/>
+          <path d="M-1,2 C-10,1 -14,7 -10,14 C-5,14 -2,8 -1,2 Z" fill="#f2f7ff" fill-opacity="0.38" stroke="#ffffff" stroke-width="0.85"/>
+          <path d="M1,2 C10,1 14,7 10,14 C5,14 2,8 1,2 Z" fill="#f2f7ff" fill-opacity="0.38" stroke="#ffffff" stroke-width="0.85"/>
+          <path d="M0,3 C-5,7 -5,15 0,18 C5,15 5,7 0,3 Z" fill="#f2f7ff" fill-opacity="0.38" stroke="#ffffff" stroke-width="0.9"/>
+          <path d="M0,2 L0,9" stroke="#ffd46e" stroke-width="2.0" stroke-linecap="round"/>
+        </g>
 
-    <style>
-      .bloom-a { transform-box: fill-box; transform-origin: center; animation: bloomSwayA 13s ease-in-out infinite; }
-      .bloom-b { transform-box: fill-box; transform-origin: center; animation: bloomSwayB 15s ease-in-out 3s infinite; }
-      .petal-fan-a { transform-box: fill-box; transform-origin: 50% 90%; animation: fanBreathe 10s ease-in-out infinite; }
-      .petal-fan-b { transform-box: fill-box; transform-origin: 50% 10%; animation: fanBreathe 11.5s ease-in-out 1.8s infinite; }
-
-      .drift-1 { transform-box: fill-box; transform-origin: center; animation: silkDriftA 15s ease-in-out 0.0s infinite; }
-      .drift-2 { transform-box: fill-box; transform-origin: center; animation: silkDriftB 17s ease-in-out 4.2s infinite; }
-      .drift-3 { transform-box: fill-box; transform-origin: center; animation: silkDriftA 16s ease-in-out 8.5s infinite; }
-
-      .dew-1 { animation: dewRise 11.5s ease-in-out 0.0s infinite; }
-      .dew-2 { animation: dewRise 13.5s ease-in-out 3.0s infinite; }
-      .dew-3 { animation: dewRise 12.0s ease-in-out 6.2s infinite; }
-      .dew-4 { animation: dewRise 14.0s ease-in-out 9.1s infinite; }
-
-      @keyframes bloomSwayA {
-        0%, 100% { transform: rotate(-4deg) translateY(0px); opacity: 0.78; }
-        50%      { transform: rotate(4.5deg) translateY(-5px); opacity: 0.98; }
-      }
-      @keyframes bloomSwayB {
-        0%, 100% { transform: rotate(3.8deg) translateY(1px); opacity: 0.74; }
-        50%      { transform: rotate(-4.2deg) translateY(-4px); opacity: 0.96; }
-      }
-      @keyframes fanBreathe {
-        0%, 100% { transform: scale(0.96); }
-        50%      { transform: scale(1.05); }
-      }
-      @keyframes silkDriftA {
-        0%   { transform: translate(0px, -14px) rotate(-18deg) scale(0.90); opacity: 0.0; }
-        20%  { transform: translate(-4px, -2px) rotate(8deg)   scale(1.02); opacity: 0.86; }
-        75%  { transform: translate(4px, 14px)  rotate(28deg)  scale(0.96); opacity: 0.86; }
-        100% { transform: translate(0px, 24px)  rotate(44deg)  scale(0.84); opacity: 0.0; }
-      }
-      @keyframes silkDriftB {
-        0%   { transform: translate(0px, -12px) rotate(22deg)  scale(0.88); opacity: 0.0; }
-        22%  { transform: translate(5px, 0px)   rotate(-6deg)  scale(1.04); opacity: 0.86; }
-        76%  { transform: translate(-4px, 14px) rotate(-26deg) scale(0.95); opacity: 0.86; }
-        100% { transform: translate(0px, 24px)  rotate(-40deg) scale(0.84); opacity: 0.0; }
-      }
-      @keyframes dewRise {
-        0%   { transform: translate(0px, 14px)  scale(0.82); opacity: 0.0; }
-        28%  { transform: translate(-3px, 2px)  scale(1.06); opacity: 0.92; }
-        72%  { transform: translate(3px, -10px) scale(0.94); opacity: 0.76; }
-        100% { transform: translate(0px, -20px) scale(0.78); opacity: 0.0; }
-      }
-
-      @media (prefers-reduced-motion: reduce) {
-        .bloom-a, .bloom-b, .petal-fan-a, .petal-fan-b,
-        .drift-1, .drift-2, .drift-3, .dew-1, .dew-2, .dew-3, .dew-4 {
-          animation: none;
-          opacity: 0.72;
-        }
-      }
-    </style>
-
-    <!-- 1. Top-Right Sculptural Glass-Lens Cobalt Iris (fully self-contained, zero edge clip) -->
-    <g transform="translate(29, 118)">
-      <g class="bloom-a"><use href="#lensIrisCobalt" transform="scale(0.95) rotate(-6)"/></g>
-    </g>
-
-    <!-- 2. Upper-Mid Drifting Detached Cobalt Silk Petal + Marigold Dew -->
-    <g class="dew-1">
-      <circle cx="20" cy="218" r="9.5" fill="url(#dewGold)"/>
-      <circle cx="38" cy="248" r="5.5" fill="url(#dewCobalt)"/>
-    </g>
-    <g transform="translate(33, 336)">
-      <g class="drift-1"><use href="#silkPetal" fill="url(#glassCobalt)" transform="scale(0.92)"/></g>
-    </g>
-
-    <!-- 3. Mid-Right Singular White Iris Glass-Lens Rosette (homage to Van Gogh's lone white iris) -->
-    <g class="dew-2">
-      <circle cx="38" cy="436" r="7.5" fill="url(#dewJade)"/>
-    </g>
-    <g transform="translate(29, 524)">
-      <g class="bloom-b"><use href="#lensIrisWhite" transform="scale(0.96) rotate(8)"/></g>
-    </g>
-
-    <!-- 4. Lower-Mid Drifting White & Gold Silk Petals + Cobalt Dew -->
-    <g class="dew-3">
-      <circle cx="21" cy="634" r="10.5" fill="url(#dewCobalt)"/>
-      <circle cx="40" cy="666" r="5.5" fill="url(#dewGold)"/>
-    </g>
-    <g transform="translate(26, 738)">
-      <g class="drift-2"><use href="#silkPetal" fill="url(#glassWhite)" transform="scale(0.86)"/></g>
-    </g>
-    <g transform="translate(38, 824)">
-      <g class="drift-3"><use href="#silkPetal" fill="url(#glassGold)" transform="scale(0.72)"/></g>
-    </g>
-
-    <!-- 5. Bottom-Right Rising Dewdrop Bokeh Cluster -->
-    <g class="dew-4">
-      <circle cx="26" cy="902" r="9.5" fill="url(#dewJade)"/>
-      <circle cx="40" cy="932" r="6.5" fill="url(#dewGold)"/>
-    </g>
+        <!-- Arching Viridian Sword-Leaf Pair -->
+        <g id="swordLeaves">
+          <path d="M0,14 C-4,3 -5,-9 -1,-18 C2,-9 3,3 1,14 Z" fill="#48c8a2" fill-opacity="0.22" stroke="#74e4c2" stroke-width="0.8"/>
+          <path d="M1,14 C6,5 9,-4 8,-13 C4,-5 2,4 0,14 Z" fill="#48c8a2" fill-opacity="0.22" stroke="#74e4c2" stroke-width="0.75"/>
+        </g>
+      </defs>
+      <style>
+        .g{font-family:'DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace;user-select:none;font-weight:600}
+        .lg{font-size:15px}.md{font-size:13px}.sm{font-size:11.5px}
+        .ic{fill:#a4c0ff}.iw{fill:#f2f7ff}.ij{fill:#70e0bc}.ig{fill:#ffd678}.et{fill:#0c1224;opacity:0.82}
+        .sw1{transform-box:fill-box;transform-origin:50% 90%;animation:irisSwayA 11s ease-in-out 0s infinite}
+        .sw2{transform-box:fill-box;transform-origin:50% 90%;animation:irisSwayB 13s ease-in-out 2.6s infinite}
+        .sw3{transform-box:fill-box;transform-origin:50% 90%;animation:irisSwayA 12s ease-in-out 5.4s infinite}
+        .tw1{animation:twk 8.5s ease-in-out 0s infinite}.tw2{animation:twk 9.5s ease-in-out 2.8s infinite}.tw3{animation:twk 9s ease-in-out 5.6s infinite}
+        @keyframes irisSwayA{0%,100%{transform:rotate(-3.5deg) translateY(0);opacity:.66}50%{transform:rotate(4deg) translateY(-3px);opacity:.98}}
+        @keyframes irisSwayB{0%,100%{transform:rotate(3.5deg) translateY(1px);opacity:.62}50%{transform:rotate(-4deg) translateY(-3px);opacity:.96}}
+        @keyframes twk{0%,100%{transform:translateY(3px);opacity:.30}50%{transform:translateY(-4px);opacity:.98}}
+        @media(prefers-reduced-motion:reduce){.sw1,.sw2,.sw3,.tw1,.tw2,.tw3{animation:none;opacity:.72}}
+      </style>
+    <g transform="translate(26,96)"><g class="sw2"><use href="#irisWhite" transform="scale(0.94)"/></g></g>
+    <g class="tw2"><text x="32" y="152" class="g sm et">✧</text><text x="31" y="151" class="g sm ig">✧</text><text x="16" y="178" class="g md ic">❀</text><text x="30" y="204" class="g sm ij">∘</text></g>
+    <g transform="translate(26,282)"><g class="sw1"><use href="#irisCobalt" transform="scale(0.94)"/></g></g>
+    <g class="tw1"><text x="17" y="342" class="g lg et">✿</text><text x="16" y="341" class="g lg ic">✿</text><text x="33" y="368" class="g sm ig">✦</text></g>
+    <g transform="translate(26,442)"><g class="sw3"><use href="#swordLeaves" transform="scale(0.96)"/></g></g>
+    <g class="tw3"><text x="30" y="498" class="g md iw">❁</text><text x="16" y="526" class="g sm ij">∘</text><text x="29" y="554" class="g sm ig">✧</text></g>
+    <g transform="translate(26,632)"><g class="sw2"><use href="#irisCobalt" transform="scale(0.92)"/></g></g>
+    <g class="tw2"><text x="16" y="692" class="g md et">✾</text><text x="15" y="691" class="g md ij">✾</text><text x="32" y="720" class="g sm ic">✦</text></g>
+    <g transform="translate(26,802)"><g class="sw1"><use href="#irisWhite" transform="scale(0.90)"/></g></g>
+    <g class="tw1"><text x="30" y="862" class="g lg ic">❀</text><text x="16" y="892" class="g sm ig">✧</text></g>
+    <g transform="translate(26,942)"><g class="sw3"><use href="#swordLeaves" transform="scale(0.88)"/></g></g>
   </svg>
 </svg>
