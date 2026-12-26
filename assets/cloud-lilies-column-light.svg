@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="none">
+  <style>
+    .drift-a { animation: driftA 9.5s ease-in-out infinite; }
+    .drift-b { animation: driftB 11.5s ease-in-out infinite; }
+    .sway { animation: swayA 8.4s ease-in-out infinite; transform-box: fill-box; transform-origin: 50% 0%; }
+    .bough { animation: boughA 9.0s ease-in-out infinite; transform-box: fill-box; transform-origin: 0% 50%; }
+    .grow { animation: growA 10.2s ease-in-out infinite; transform-box: fill-box; transform-origin: 50% 100%; }
+    .pulse { animation: pulseA 7.4s ease-in-out infinite; }
+    @keyframes driftA {
+      0%, 100% { transform: translate(0px, 0px); opacity: 0.74; }
+      50% { transform: translate(2.2px, -4.5px); opacity: 0.96; }
+    }
+    @keyframes driftB {
+      0%, 100% { transform: translate(0px, 0px); opacity: 0.66; }
+      50% { transform: translate(-2.4px, 4.2px); opacity: 0.94; }
+    }
+    @keyframes swayA {
+      0%, 100% { transform: rotate(-1.8deg); opacity: 0.74; }
+      50% { transform: rotate(2.1deg); opacity: 0.96; }
+    }
+    @keyframes boughA {
+      0%, 100% { transform: rotate(-1.6deg); opacity: 0.74; }
+      50% { transform: rotate(1.8deg); opacity: 0.96; }
+    }
+    @keyframes growA {
+      0%, 100% { transform: rotate(-1.2deg); opacity: 0.74; }
+      50% { transform: rotate(1.4deg); opacity: 0.96; }
+    }
+    @keyframes pulseA {
+      0%, 100% { opacity: 0.44; }
+      50% { opacity: 0.92; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .drift-a, .drift-b, .sway, .bough, .grow, .pulse { animation: none !important; }
+    }
+  </style>
+  <defs>
+    <g id="orangerieLotus">
+      <ellipse cx="0" cy="6" rx="18" ry="5.5" fill="none" stroke="#386a92" stroke-width="0.72" stroke-opacity="0.58"/>
+      <ellipse cx="0" cy="7" rx="11.5" ry="3.4" fill="none" stroke="#5c3e86" stroke-width="0.62" stroke-opacity="0.46"/>
+      <path d="M0,4 C-11,2 -15,-5 -10,-11 C-6,-13 -2,-5 0,4 Z" fill="#8668b4" fill-opacity="0.16" stroke="#5c3e86" stroke-width="0.82"/>
+      <path d="M0,4 C11,2 15,-5 10,-11 C6,-13 2,-5 0,4 Z" fill="#8668b4" fill-opacity="0.16" stroke="#5c3e86" stroke-width="0.82"/>
+      <path d="M0,4 C-6,-3 -6,-13 0,-16 C6,-13 6,-3 0,4 Z" fill="#ae5886" fill-opacity="0.22" stroke="#5c3e86" stroke-width="0.86"/>
+      <circle cx="0" cy="-2.5" r="1.7" fill="#9a6c1c" fill-opacity="0.90"/>
+    </g>
+    <g id="mirrorRibbon">
+      <path d="M-16,-24 Q0,-30 16,-22" fill="none" stroke="#386a92" stroke-width="0.8" stroke-opacity="0.58" stroke-linecap="round"/>
+      <path d="M-11,-10 Q3,-14 14,-8" fill="none" stroke="#5c3e86" stroke-width="0.75" stroke-opacity="0.52" stroke-linecap="round"/>
+      <path d="M-14,8 Q-2,2 12,8" fill="none" stroke="#ae5886" stroke-width="0.72" stroke-opacity="0.50" stroke-linecap="round"/>
+      <path d="M-8,24 Q4,20 15,24" fill="none" stroke="#386a92" stroke-width="0.68" stroke-opacity="0.46" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <svg x="14" y="0" width="48" height="1000" viewBox="0 0 48 1000" preserveAspectRatio="xMinYMid meet">
+    <g class="drift-a" style="animation-delay:0s"><use href="#orangerieLotus" x="24" y="218"/></g>
+    <g class="drift-b" style="animation-delay:2.2s"><use href="#orangerieLotus" x="24" y="756"/></g>
+  </svg>
+  <svg x="938" y="0" width="52" height="1000" viewBox="0 0 52 1000" preserveAspectRatio="xMaxYMid meet">
+    <g class="drift-b" style="animation-delay:0.8s"><use href="#mirrorRibbon" x="26" y="196"/></g>
+    <g class="drift-a" style="animation-delay:2.5s"><use href="#mirrorRibbon" x="26" y="718"/></g>
+  </svg>
+</svg>

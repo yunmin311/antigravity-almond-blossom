@@ -1,0 +1,67 @@
+{
+  "id": "orchard-bloom-dark",
+  "label": "Orchard in Bloom",
+  "mode": "dark",
+  "seeds": {
+    // Core opaque palette — Louveciennes moonlit slate-blue, pearlescent sky & orchard sage
+    "background": "#11171f",
+    "foreground": "#edf3f8",
+    "primary": "#80c4f0",
+    "primaryForeground": "#0a1a26",
+    "codeForeground": "#9ed2f6",
+
+    // 91% translucent twilight-slate sidebar & moonlit orchard cards
+    "sidebar": "#1a232ee8",
+    "card": "#222d3be8",
+    "homeGlow": "#7ac0f028",
+    "border": "#92b8d826",
+    "cardBorder": "#92b8d834",
+    "sidebarStrong": "#1f2a38",
+    "cardStrong": "#283546f7",
+    "borderStrong": "#88b6dc7a",
+    "cardBorderStrong": "#88b6dc72",
+
+    // Semantic accents (WCAG AA >= 4.7:1)
+    "link": "#8ad8a0",
+    "success": "#86d69c",
+    "warning": "#f2c46e",
+    "error": "#ff827e"
+  },
+  "syntax": {
+    "comment": "#8ea2b4",
+    "punctuation": "#a4b8ca",
+    "property": "#94cef4",
+    "deleted": "#ff827e",
+    "inserted": "#86d69c",
+    "tag": "#84c6f2",
+    "constant": "#f2c46e",
+    "number": "#f2b46a",
+    "string": "#92dca8",
+    "attrName": "#a4d4f6",
+    "builtin": "#8ad8a0",
+    "operator": "#b0c4d4",
+    "variable": "#edf3f8",
+    "attrValue": "#92dca8",
+    "keyword": "#80c4f0",
+    "function": "#92dca8",
+    "className": "#d4aeea",
+    "regex": "#f2cc88"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/orchard-bloom-home-dark.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/orchard-bloom-chat-dark.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/orchard-bloom-column-dark.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

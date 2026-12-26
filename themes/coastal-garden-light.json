@@ -1,0 +1,67 @@
+{
+  "id": "coastal-garden-light",
+  "label": "Coastal Garden",
+  "mode": "light",
+  "seeds": {
+    // Core opaque palette — Isles of Shoals seashell coral-sand, hollyhock scarlet & Atlantic cobalt
+    "background": "#faf6f3",
+    "foreground": "#24201f",
+    "primary": "#bc3a34",
+    "primaryForeground": "#fffaf9",
+    "codeForeground": "#9a2d28",
+
+    // 91% translucent sunlit coral-shell sidebar & warm coastal ivory cards
+    "sidebar": "#f2e5dfe8",
+    "card": "#fdfbf9e8",
+    "homeGlow": "#d4544c22",
+    "border": "#845e5426",
+    "cardBorder": "#845e5436",
+    "sidebarStrong": "#e8d5cc",
+    "cardStrong": "#fefdfbfa",
+    "borderStrong": "#6e4c4280",
+    "cardBorderStrong": "#6e4c4278",
+
+    // Semantic accents (WCAG AA >= 4.7:1)
+    "link": "#1b5e94",
+    "success": "#286a48",
+    "warning": "#94540c",
+    "error": "#b82c2c"
+  },
+  "syntax": {
+    "comment": "#5d6c7a",
+    "punctuation": "#4b5a68",
+    "property": "#ad3430",
+    "deleted": "#b82c2c",
+    "inserted": "#286a48",
+    "tag": "#be3a36",
+    "constant": "#94540c",
+    "number": "#985012",
+    "string": "#286a48",
+    "attrName": "#b43c38",
+    "builtin": "#1c5f96",
+    "operator": "#526270",
+    "variable": "#1e2732",
+    "attrValue": "#286a48",
+    "keyword": "#be3a36",
+    "function": "#1c5c92",
+    "className": "#764284",
+    "regex": "#8e5014"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/coastal-garden-home-light.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/coastal-garden-chat-light.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/coastal-garden-column-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "cloud-lilies-light",
+  "label": "Cloud Lilies",
+  "mode": "light",
+  "seeds": {
+    // Core opaque palette — Orangerie dusty rose-lilac pearl, smoky iris-mauve & pond-mirror slate
+    "background": "#f7f3f9",
+    "foreground": "#241d2a",
+    "primary": "#694a8e",
+    "primaryForeground": "#fdfbff",
+    "codeForeground": "#583c7a",
+
+    // 91% translucent smoky dusty-rose-lilac sidebar & pearl-blush cards
+    "sidebar": "#eae2eee8",
+    "card": "#fcf9fee8",
+    "homeGlow": "#9468a622",
+    "border": "#72587e26",
+    "cardBorder": "#72587e36",
+    "sidebarStrong": "#ded2e4",
+    "cardStrong": "#fefcfffa",
+    "borderStrong": "#5c446880",
+    "cardBorderStrong": "#5c446878",
+
+    // Semantic accents (WCAG AA >= 4.7:1)
+    "link": "#2e6088",
+    "success": "#2c6a4a",
+    "warning": "#905612",
+    "error": "#b03052"
+  },
+  "syntax": {
+    "comment": "#665e76",
+    "punctuation": "#544c64",
+    "property": "#66468e",
+    "deleted": "#b03052",
+    "inserted": "#2c6a4a",
+    "tag": "#744c9c",
+    "constant": "#905612",
+    "number": "#8c4e18",
+    "string": "#2a684a",
+    "attrName": "#86427c",
+    "builtin": "#2e6088",
+    "operator": "#5a526c",
+    "variable": "#252030",
+    "attrValue": "#2a684a",
+    "keyword": "#6b4b94",
+    "function": "#2c5e88",
+    "className": "#963c6e",
+    "regex": "#8a5018"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/cloud-lilies-home-light.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/cloud-lilies-chat-light.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/cloud-lilies-column-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

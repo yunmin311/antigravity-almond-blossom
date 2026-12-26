@@ -1,0 +1,67 @@
+{
+  "id": "wisteria-dark",
+  "label": "Wisteria",
+  "mode": "dark",
+  "seeds": {
+    // Core opaque palette — Midnight lagoon indigo, refined periwinkle-wisteria (zero purple overflow)
+    "background": "#0e131e",
+    "foreground": "#eef0fa",
+    "primary": "#9ea0e8",
+    "primaryForeground": "#0d1024",
+    "codeForeground": "#b6b8f2",
+
+    // 91% translucent twilight-indigo sidebar & dusk-lagoon cards
+    "sidebar": "#171e2ee8",
+    "card": "#1e273ae8",
+    "homeGlow": "#8e92dc22",
+    "border": "#9098d426",
+    "cardBorder": "#9098d434",
+    "sidebarStrong": "#1c2438",
+    "cardStrong": "#253048f7",
+    "borderStrong": "#8c94d87a",
+    "cardBorderStrong": "#8c94d872",
+
+    // Semantic accents (WCAG AA >= 4.7:1)
+    "link": "#72c8ee",
+    "success": "#7ed8a4",
+    "warning": "#f4c46a",
+    "error": "#ff808c"
+  },
+  "syntax": {
+    "comment": "#909cb4",
+    "punctuation": "#a6b2ca",
+    "property": "#b2b6ec",
+    "deleted": "#ff808c",
+    "inserted": "#7ed8a4",
+    "tag": "#a6a8e8",
+    "constant": "#f4c46a",
+    "number": "#f2b468",
+    "string": "#88dca8",
+    "attrName": "#bec0f0",
+    "builtin": "#72c8ee",
+    "operator": "#b2bed4",
+    "variable": "#eef0fa",
+    "attrValue": "#88dca8",
+    "keyword": "#9ea0e8",
+    "function": "#7ecdf2",
+    "className": "#d4b0d8",
+    "regex": "#f2cc84"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/wisteria-home-dark.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/wisteria-chat-dark.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/wisteria-column-dark.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

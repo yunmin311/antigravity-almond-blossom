@@ -1,0 +1,67 @@
+{
+  "id": "coastal-garden-dark",
+  "label": "Coastal Garden",
+  "mode": "dark",
+  "seeds": {
+    // Core opaque palette — Shoals starlight Atlantic navy, glowing coral-rose & seafoam sky
+    "background": "#0e1520",
+    "foreground": "#eef3f8",
+    "primary": "#f67a72",
+    "primaryForeground": "#220908",
+    "codeForeground": "#fa9c94",
+
+    // 91% translucent midnight-sea sidebar & harbor twilight cards
+    "sidebar": "#172130e8",
+    "card": "#1e2b3de8",
+    "homeGlow": "#f2787028",
+    "border": "#8cb8dc26",
+    "cardBorder": "#8cb8dc34",
+    "sidebarStrong": "#1c283a",
+    "cardStrong": "#25344af7",
+    "borderStrong": "#82b4dc7a",
+    "cardBorderStrong": "#82b4dc72",
+
+    // Semantic accents (WCAG AA >= 4.7:1)
+    "link": "#74c8f2",
+    "success": "#80d8a8",
+    "warning": "#f4c468",
+    "error": "#ff7c7c"
+  },
+  "syntax": {
+    "comment": "#8ea2b8",
+    "punctuation": "#a4b8ce",
+    "property": "#fa928a",
+    "deleted": "#ff7c7c",
+    "inserted": "#80d8a8",
+    "tag": "#f67e76",
+    "constant": "#f4c468",
+    "number": "#f2b264",
+    "string": "#8adcb0",
+    "attrName": "#faa096",
+    "builtin": "#74c8f2",
+    "operator": "#b0c4d8",
+    "variable": "#eef3f8",
+    "attrValue": "#8adcb0",
+    "keyword": "#f67a72",
+    "function": "#7ecdf4",
+    "className": "#d8a8e4",
+    "regex": "#f2ca84"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/coastal-garden-home-dark.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/coastal-garden-chat-dark.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/coastal-garden-column-dark.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

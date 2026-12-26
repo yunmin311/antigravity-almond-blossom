@@ -1,0 +1,67 @@
+{
+  "id": "wisteria-light",
+  "label": "Wisteria",
+  "mode": "light",
+  "seeds": {
+    // Core opaque palette — Giverny aqua-lagoon mist, hanging wisteria violet & cerulean shimmer
+    "background": "#f2f7f9",
+    "foreground": "#1b242c",
+    "primary": "#5a42a0",
+    "primaryForeground": "#fbfaff",
+    "codeForeground": "#4d368e",
+
+    // 91% translucent Giverny aqua-lagoon sidebar & airy lagoon-white cards
+    "sidebar": "#d9eaf0e8",
+    "card": "#f9fcfde8",
+    "homeGlow": "#5e7ec422",
+    "border": "#3c6c8426",
+    "cardBorder": "#3c6c8436",
+    "sidebarStrong": "#c8e0ea",
+    "cardStrong": "#fbfefefa",
+    "borderStrong": "#325e7680",
+    "cardBorderStrong": "#325e7678",
+
+    // Semantic accents (WCAG AA >= 4.6:1)
+    "link": "#1d628c",
+    "success": "#276846",
+    "warning": "#925408",
+    "error": "#b42c3c"
+  },
+  "syntax": {
+    "comment": "#625e78",
+    "punctuation": "#504c66",
+    "property": "#5c3e9c",
+    "deleted": "#b42c3c",
+    "inserted": "#276846",
+    "tag": "#6844aa",
+    "constant": "#925408",
+    "number": "#8e4e18",
+    "string": "#266848",
+    "attrName": "#6e429c",
+    "builtin": "#1d628c",
+    "operator": "#54506c",
+    "variable": "#231f34",
+    "attrValue": "#266848",
+    "keyword": "#6244a4",
+    "function": "#1d5c88",
+    "className": "#863878",
+    "regex": "#884e16"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/wisteria-home-light.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/wisteria-chat-light.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/wisteria-column-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

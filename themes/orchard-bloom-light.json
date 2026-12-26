@@ -1,0 +1,67 @@
+{
+  "id": "orchard-bloom-light",
+  "label": "Orchard in Bloom",
+  "mode": "light",
+  "seeds": {
+    // Core opaque palette — Louveciennes orchard pear-leaf cream, spring sky cerulean & fresh sage
+    "background": "#f6f8f4",
+    "foreground": "#1e2620",
+    "primary": "#25648c",
+    "primaryForeground": "#f8fcff",
+    "codeForeground": "#1f5678",
+
+    // 91% translucent Louveciennes pear-leaf sage sidebar & sunlit ivory cards
+    "sidebar": "#e4ece0e8",
+    "card": "#fbfdfae8",
+    "homeGlow": "#4c8a5e22",
+    "border": "#526e5826",
+    "cardBorder": "#526e5836",
+    "sidebarStrong": "#d6e2d0",
+    "cardStrong": "#fdfefcfa",
+    "borderStrong": "#425e4880",
+    "cardBorderStrong": "#425e4878",
+
+    // Semantic accents (WCAG AA >= 4.7:1)
+    "link": "#2d6940",
+    "success": "#2a683e",
+    "warning": "#92560c",
+    "error": "#b63030"
+  },
+  "syntax": {
+    "comment": "#5c6c78",
+    "punctuation": "#4b5b68",
+    "property": "#225c84",
+    "deleted": "#b63030",
+    "inserted": "#2a683e",
+    "tag": "#28648c",
+    "constant": "#92560c",
+    "number": "#985214",
+    "string": "#2b6940",
+    "attrName": "#2a648a",
+    "builtin": "#25658e",
+    "operator": "#526270",
+    "variable": "#1e2730",
+    "attrValue": "#2b6940",
+    "keyword": "#25658e",
+    "function": "#2e6844",
+    "className": "#6e4682",
+    "regex": "#8a5216"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/orchard-bloom-home-light.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/orchard-bloom-chat-light.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/orchard-bloom-column-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

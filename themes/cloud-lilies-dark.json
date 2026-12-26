@@ -1,0 +1,67 @@
+{
+  "id": "cloud-lilies-dark",
+  "label": "Cloud Lilies",
+  "mode": "dark",
+  "seeds": {
+    // Core opaque palette — Orangerie twilight slate, refined smoky dusty-mauve (zero purple overflow)
+    "background": "#13111c",
+    "foreground": "#f1eef8",
+    "primary": "#b5a2d8",
+    "primaryForeground": "#141020",
+    "codeForeground": "#c8b8e4",
+
+    // 91% translucent dusk-mauve sidebar & amethyst-slate cards
+    "sidebar": "#1d1a2ae8",
+    "card": "#262236e8",
+    "homeGlow": "#a692cc22",
+    "border": "#a496c426",
+    "cardBorder": "#a496c434",
+    "sidebarStrong": "#242034",
+    "cardStrong": "#2e2942f7",
+    "borderStrong": "#9c8ec07a",
+    "cardBorderStrong": "#9c8ec072",
+
+    // Semantic accents (WCAG AA >= 4.7:1)
+    "link": "#8ac2ea",
+    "success": "#88d6aa",
+    "warning": "#f2c674",
+    "error": "#ff84a0"
+  },
+  "syntax": {
+    "comment": "#9890aa",
+    "punctuation": "#aea6c0",
+    "property": "#c2b2e0",
+    "deleted": "#ff84a0",
+    "inserted": "#88d6aa",
+    "tag": "#baa6dc",
+    "constant": "#f2c674",
+    "number": "#f0b670",
+    "string": "#90dab0",
+    "attrName": "#dab2ce",
+    "builtin": "#8ac2ea",
+    "operator": "#bab2cc",
+    "variable": "#f1eef8",
+    "attrValue": "#90dab0",
+    "keyword": "#b5a2d8",
+    "function": "#92c8ee",
+    "className": "#e2acc8",
+    "regex": "#f0cc8a"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/cloud-lilies-home-dark.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/cloud-lilies-chat-dark.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/cloud-lilies-column-dark.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
