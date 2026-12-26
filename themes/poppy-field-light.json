@@ -1,0 +1,67 @@
+{
+  "id": "poppy-field-light",
+  "label": "Poppy Field",
+  "mode": "light",
+  "seeds": {
+    // Core opaque palette — Warm Giverny porcelain rose-ivory & Monet poppy vermilion
+    "background": "#fbf3f0",
+    "foreground": "#2b1316",
+    "primary": "#c43834",
+    "primaryForeground": "#fff9f8",
+    "codeForeground": "#9e2b2a",
+
+    // 91% translucent soft blush-coral parchment sidebar & porcelain-rose cards
+    "sidebar": "#f4e1dce8",
+    "card": "#fffaf8e8",
+    "homeGlow": "#e85d5226",
+    "border": "#b6444026",
+    "cardBorder": "#b6444036",
+    "sidebarStrong": "#ebd2cb",
+    "cardStrong": "#fffaf8f7",
+    "borderStrong": "#a4383684",
+    "cardBorderStrong": "#a438367c",
+
+    // Semantic accents (WCAG AA >= 4.7:1)
+    "link": "#b23230",
+    "success": "#286b3e",
+    "warning": "#98500a",
+    "error": "#b82432"
+  },
+  "syntax": {
+    "comment": "#7a585c",
+    "punctuation": "#644448",
+    "property": "#ad3230",
+    "deleted": "#b82432",
+    "inserted": "#286b3e",
+    "tag": "#c03834",
+    "constant": "#9a4d0a",
+    "number": "#a65010",
+    "string": "#286b3e",
+    "attrName": "#b43c32",
+    "builtin": "#32589e",
+    "operator": "#6e4c50",
+    "variable": "#2f171a",
+    "attrValue": "#286b3e",
+    "keyword": "#c43834",
+    "function": "#2b5298",
+    "className": "#7c326e",
+    "regex": "#944c12"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/poppy-field-home-light.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/poppy-field-chat-light.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/poppy-field-column-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "poppy-field-dark",
+  "label": "Poppy Field",
+  "mode": "dark",
+  "seeds": {
+    // Core opaque palette — Velvety Crimson Dusk twilight plum & luminous coral-poppy
+    "background": "#170e12",
+    "foreground": "#faecea",
+    "primary": "#f27268",
+    "primaryForeground": "#1d090d",
+    "codeForeground": "#f89c92",
+
+    // 91% translucent deep rosewood-burgundy sidebar & dusk-velvet cards
+    "sidebar": "#22141ae8",
+    "card": "#2a1920e8",
+    "homeGlow": "#f26e642c",
+    "border": "#f4968e24",
+    "cardBorder": "#f4968e32",
+    "sidebarStrong": "#2a1820",
+    "cardStrong": "#331f27f7",
+    "borderStrong": "#f272687a",
+    "cardBorderStrong": "#f2726872",
+
+    // Semantic accents (WCAG AA >= 4.7:1)
+    "link": "#f6887e",
+    "success": "#84d69c",
+    "warning": "#f7c46a",
+    "error": "#ff7882"
+  },
+  "syntax": {
+    "comment": "#b5929a",
+    "punctuation": "#c8a8b0",
+    "property": "#f68c82",
+    "deleted": "#ff7882",
+    "inserted": "#84d69c",
+    "tag": "#f4786e",
+    "constant": "#f7c46a",
+    "number": "#f6b464",
+    "string": "#94daa8",
+    "attrName": "#f89c90",
+    "builtin": "#9ac2ff",
+    "operator": "#d4b4bc",
+    "variable": "#faecea",
+    "attrValue": "#94daa8",
+    "keyword": "#f27268",
+    "function": "#9ec6ff",
+    "className": "#e4a4dc",
+    "regex": "#f6cc84"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/poppy-field-home-dark.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/poppy-field-chat-dark.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/poppy-field-column-dark.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

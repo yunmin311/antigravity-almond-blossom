@@ -1,14 +1,14 @@
 {
   "name": "flora-atelier",
   "displayName": "Flora Atelier",
-  "version": "1.6.0",
+  "version": "1.8.0",
   "author": {
     "name": "yunmin311",
     "url": "https://github.com/yunmin311"
   },
   "homepage": "https://github.com/yunmin311/antigravity-flora-atelier",
   "repository": "https://github.com/yunmin311/antigravity-flora-atelier",
-  "description": "Botanical masterpiece theme studio for Antigravity — paired Light & Dark editions of Van Gogh's Almond Blossom (1890), Monet's Water Lilies (1906), Van Gogh's Irises (1889), and Hermann Urban's Sunflowers (1924), featuring crisp oil brushwork, painting-locked botanical ASCII effects, and dual-side sidebar-safe 60fps SVG reading margins.",
+  "description": "Botanical masterpiece theme studio for Antigravity — 6 paired Light & Dark museum editions: Van Gogh's Almond Blossom (1890), Monet's Water Lilies (1906), Van Gogh's Irises (1889), Hermann Urban's Sunflowers (1924), Monet's Poppy Field (Giverny, 1891), and Monet's Poppies at Argenteuil (1873), with zero-blur brushwork, bespoke botanical ASCII lighting, and fine-line translucent 60fps SVG margins.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "帮我微调 Flora Atelier 中任意一套主题的面板透明度、遮罩或配色",

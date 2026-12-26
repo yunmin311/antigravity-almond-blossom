@@ -1,0 +1,67 @@
+{
+  "id": "argenteuil-poppies-dark",
+  "label": "Argenteuil Poppies",
+  "mode": "dark",
+  "seeds": {
+    // Core opaque palette — Serene French twilight eucalyptus-slate, glowing vermilion & moonlit parasol blue
+    "background": "#101716",
+    "foreground": "#edf3ee",
+    "primary": "#f27458",
+    "primaryForeground": "#1c0a06",
+    "codeForeground": "#f69c84",
+
+    // 91% translucent deep eucalyptus-slate sidebar & twilight meadow cards
+    "sidebar": "#192321e8",
+    "card": "#202d2ae8",
+    "homeGlow": "#f0725428",
+    "border": "#96c4aa24",
+    "cardBorder": "#96c4aa32",
+    "sidebarStrong": "#1f2b28",
+    "cardStrong": "#273733f7",
+    "borderStrong": "#88c2a07a",
+    "cardBorderStrong": "#88c2a072",
+
+    // Semantic accents (WCAG AA >= 4.7:1)
+    "link": "#7ac4ec",
+    "success": "#88d89c",
+    "warning": "#f4c268",
+    "error": "#ff7a78"
+  },
+  "syntax": {
+    "comment": "#8ea898",
+    "punctuation": "#a4bcb0",
+    "property": "#f69076",
+    "deleted": "#ff7a78",
+    "inserted": "#88d89c",
+    "tag": "#f27a5e",
+    "constant": "#f4c268",
+    "number": "#f4b260",
+    "string": "#96dca8",
+    "attrName": "#f8a084",
+    "builtin": "#7ac4ec",
+    "operator": "#b0c8bc",
+    "variable": "#edf3ee",
+    "attrValue": "#96dca8",
+    "keyword": "#f27458",
+    "function": "#82caf0",
+    "className": "#d4a8e0",
+    "regex": "#f2ca82"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/argenteuil-poppies-home-dark.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/argenteuil-poppies-chat-dark.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/argenteuil-poppies-column-dark.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "argenteuil-poppies-light",
+  "label": "Argenteuil Poppies",
+  "mode": "light",
+  "seeds": {
+    // Core opaque palette — Warm French canvas linen, Argenteuil sage, vermilion poppy & cerulean parasol
+    "background": "#f6f4ee",
+    "foreground": "#1e2620",
+    "primary": "#c4432b",
+    "primaryForeground": "#fffaf8",
+    "codeForeground": "#9e3320",
+
+    // 91% translucent misty French sage-meadow sidebar & warm linen cards
+    "sidebar": "#e4eadfe8",
+    "card": "#fbfaf6e8",
+    "homeGlow": "#d85a3c22",
+    "border": "#5c766026",
+    "cardBorder": "#5c766036",
+    "sidebarStrong": "#d8e2d2",
+    "cardStrong": "#fdfcf9f7",
+    "borderStrong": "#48644c80",
+    "cardBorderStrong": "#48644c78",
+
+    // Semantic accents (WCAG AA >= 4.7:1)
+    "link": "#24628f",
+    "success": "#2e6b40",
+    "warning": "#98520c",
+    "error": "#b82e2e"
+  },
+  "syntax": {
+    "comment": "#627266",
+    "punctuation": "#4e5e52",
+    "property": "#ad3c26",
+    "deleted": "#b82e2e",
+    "inserted": "#2e6b40",
+    "tag": "#c0422a",
+    "constant": "#98520c",
+    "number": "#a25210",
+    "string": "#2d6a3e",
+    "attrName": "#b44428",
+    "builtin": "#24628f",
+    "operator": "#546458",
+    "variable": "#222b24",
+    "attrValue": "#2d6a3e",
+    "keyword": "#c4432b",
+    "function": "#225c88",
+    "className": "#6e4478",
+    "regex": "#8e4e14"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/argenteuil-poppies-home-light.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/argenteuil-poppies-chat-light.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/argenteuil-poppies-column-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
